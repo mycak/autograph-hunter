@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T07:51:14.849701+00:00",
+  "updatedAt": "2026-11-29T06:24:04Z",
   "rates": {
     "date": "2026-11-27",
     "values": {
@@ -6963,9 +6963,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 2126 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-11-28T06:23:22Z",
-      "lastSuccessAt": "2026-11-28T06:23:22Z",
+      "message": "Browse API: 2123 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-11-29T06:24:04Z",
+      "lastSuccessAt": "2026-11-29T06:24:04Z",
       "agent": {
         "checkedAt": "2026-11-28T07:49:17.270140+00:00",
         "offers": 22,
@@ -7246,18 +7246,10 @@
     "nazario"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-11-28T06:23:22Z",
+    "checkedAt": "2026-11-29T06:24:04Z",
     "playersSearched": 28,
-    "candidates": 2126,
+    "candidates": 2123,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-11-28T07:51:14.849701+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "pele",
-      "pirlo"
-    ],
-    "message": "2126 tropów Browse API dla 28 piłkarzy. Przegląd częściowy dla Ibrahimovicia i Pelégo oraz dodatkowych kandydatów wybranych z radaru. W sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
