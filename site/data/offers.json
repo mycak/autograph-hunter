@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T07:41:02.277051+00:00",
+  "updatedAt": "2026-11-30T06:34:50Z",
   "rates": {
     "date": "2026-11-27",
     "values": {
@@ -7292,9 +7292,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 2123 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-11-29T06:24:04Z",
-      "lastSuccessAt": "2026-11-29T06:24:04Z",
+      "message": "Browse API: 2115 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-11-30T06:34:50Z",
+      "lastSuccessAt": "2026-11-30T06:34:50Z",
       "agent": {
         "checkedAt": "2026-11-29T07:40:47.670774+00:00",
         "offers": 15,
@@ -7575,19 +7575,10 @@
     "nazario"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-11-29T06:24:04Z",
+    "checkedAt": "2026-11-30T06:34:50Z",
     "playersSearched": 28,
-    "candidates": 2123,
+    "candidates": 2115,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-11-29T07:41:02.277051+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "pele",
-      "roberto-carlos",
-      "figo"
-    ],
-    "message": "2123 tropów Browse API dla 28 piłkarzy. Przegląd częściowy dla Ibrahimovicia, Pelégo, Roberto Carlosa i Figo. W sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
