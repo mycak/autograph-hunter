@@ -1,6 +1,6 @@
 # Autograph Hunter
 
-Polski dashboard kolekcjonerski: sześć rankingów do 10 ofert autografów Zinedine’a Zidane’a, Cristiano Ronaldo i Ronaldo Nazário — karty Topps/Panini oraz koszulki.
+Polski dashboard kolekcjonerski: osiem rankingów do 10 ofert autografów Zinedine’a Zidane’a, Cristiano Ronaldo, Ronaldo Nazário i Ronaldinho — karty Topps/Panini oraz koszulki.
 
 ## Uruchomienie
 
@@ -47,7 +47,7 @@ Klucze workflow są używane wyłącznie na serwerze GitHub Actions. Nigdy nie d
 
 ### Ulubieni i równoległe skanowanie
 
-Trwała konfiguracja [watchlist.json](site/data/watchlist.json) zachowuje Zinedine’a Zidane’a, Cristiano Ronaldo i Ronaldo Nazário jako trzech ulubionych. Importy ofert nie nadpisują tej listy. Osobne rankingi i identyfikatory R9/CR7 pozostają rozdzielone.
+Trwała konfiguracja [watchlist.json](site/data/watchlist.json) zachowuje Zinedine’a Zidane’a, Cristiano Ronaldo, Ronaldo Nazário i Ronaldinho jako czterech ulubionych. Importy ofert nie nadpisują tej listy. Osobne rankingi i identyfikatory R9/CR7 pozostają rozdzielone.
 
 W `.agents/skills/` są oddzielne procedury wyszukiwania dla wszystkich15 źródeł i koordynator `autograph-hunter-parallel-scan`. Kopie są zainstalowane w lokalnym katalogu skilli Codex. Każdy agent bada przydzielone źródło lub rozłączną grupę, zapisuje własny raport i nie dotyka wspólnych danych. Koordynator waliduje raporty poleceniem `python3 scripts/merge-agent-reports.py <raporty...> --out <combined.json>`, potem wykonuje jeden import i publikację. Duplikaty ID/URL zatrzymują scalanie bez nadpisania poprzedniego wyniku. Sześć obowiązkowych źródeł i codzienny harmonogram pozostają bez zmian; skille dziewięciu dodatkowych serwisów nie oznaczają ich automatycznej kontroli.
 
@@ -88,4 +88,4 @@ GitHub Free udostępnia Pages dla repozytoriów publicznych; Pages dla prywatneg
 
 ## Okazje eBay
 
-Na stronie głównej działa osobna sekcja odchyleń cen dla radaru 28 piłkarzy. Pokazuje tylko oferty eBay ze sprawdzonym podpisem, dostawą PL i co najmniej trzema zgodnymi porównaniami: minimum 20% poniżej mediany i 10% poniżej najtańszego porównania. Rankingi trzech ulubionych i ich dotychczasowe źródła pozostają osobno. Kontrakt, import i procedura aktualizacji: [docs/ebay-opportunities.md](docs/ebay-opportunities.md).
+Na stronie głównej działa osobna sekcja odchyleń cen dla radaru 28 piłkarzy. Pokazuje tylko oferty eBay ze sprawdzonym podpisem, dostawą PL i co najmniej trzema zgodnymi porównaniami: minimum 20% poniżej mediany i 10% poniżej najtańszego porównania. Rankingi czterech ulubionych i ich dotychczasowe źródła pozostają osobno. Kontrakt, import i procedura aktualizacji: [docs/ebay-opportunities.md](docs/ebay-opportunities.md).

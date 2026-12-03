@@ -17,12 +17,12 @@ class PipelineTests(unittest.TestCase):
             return {'access_token':'test'} if 'oauth2' in url else {'itemSummaries':[]}
         config=m.watchlist()
         self.assertEqual(len(config['monitoredPlayers']),28)
-        self.assertEqual(config['favoritePlayers'],['zidane','ronaldo','nazario'])
+        self.assertEqual(config['favoritePlayers'],['zidane','ronaldo','nazario','ronaldinho'])
         self.assertEqual(m.collect_ebay('id','secret',NOW,fetch,player_ids=config['monitoredPlayers']),[])
         self.assertEqual(len(calls),57)
         self.assertTrue(any('David+Beckham' in url for url in calls))
     def test_new_player_identity_cannot_be_assigned_from_query_alone(self):
-        for player,title in [('messi','Topps Lionel Messi autograph'),('kaka','Panini Kaká auto'),('roberto-carlos','Topps Roberto Carlos autograph')]:
+        for player,title in [('messi','Topps Lionel Messi autograph'),('ronaldinho','Panini Ronaldinho autograph'),('kaka','Panini Kaká auto'),('roberto-carlos','Topps Roberto Carlos autograph')]:
             candidate=m.normalize_ebay({**self.item(),'title':title},player,'card',NOW)
             self.assertEqual(candidate['player'],player)
             self.assertIs(candidate['active'],False)
@@ -102,7 +102,7 @@ class PipelineTests(unittest.TestCase):
             return {'itemSummaries':[self.item()]}
         found=m.collect_ebay('id','secret',NOW,fetch)
         self.assertEqual(len(found),1)
-        self.assertEqual(len(calls),13)
+        self.assertEqual(len(calls),17)
         self.assertTrue(any('Nazario' in u and 'Ronaldo' in u for u in calls))
         self.assertTrue(all('deliveryCountry' in u for u in calls[1:]))
 

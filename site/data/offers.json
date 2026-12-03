@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T07:07:33.786999+00:00",
+  "updatedAt": "2026-12-03T08:11:52Z",
   "rates": {
     "date": "2026-12-02",
     "values": {
@@ -2338,6 +2338,42 @@
       }
     },
     {
+      "id": "ebay:v1|147572829201|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "shirt",
+      "title": "Ronaldinho — koszulka Brazylii w stylu MŚ 2002 nr 11",
+      "url": "https://www.ebay.pl/itm/147572829201",
+      "image": "https://i.ebayimg.com/images/g/jkgAAeSw0p1qqA8i/s-l1600.jpg",
+      "price": 150.0,
+      "currency": "GBP",
+      "shipping": 30.0,
+      "fees": null,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Ciemny podpis na żółtym materiale po prawej stronie zielonego numeru 11. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.939662+00:00",
+      "lastSeen": "2026-12-03T08:09:38.939662+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.939662+00:00",
+          "price": 150.0
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/qagAAeSw~n5qqA8j/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Ciemny podpis na żółtym materiale po prawej stronie zielonego numeru 11."
+      }
+    },
+    {
       "id": "ebay:v1|147639931946|0",
       "source": "eBay",
       "player": "ronaldo",
@@ -2660,6 +2696,42 @@
           "price": 2830.0
         }
       ]
+    },
+    {
+      "id": "ebay:v1|168899938287|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "card",
+      "title": "Ronaldinho — Topps Museum Collection 2024/25 Black Diamond Auto /10 PSA 9",
+      "url": "https://www.ebay.pl/itm/168899938287",
+      "image": "https://i.ebayimg.com/images/g/~VAAAeSwDIJrD-xV/s-l1600.jpg",
+      "price": 1670.0,
+      "currency": "GBP",
+      "shipping": 14.95,
+      "fees": null,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Niebieski podpis na jasnym polu pod zdjęciem Ronaldinho w stroju Barcelony. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.831070+00:00",
+      "lastSeen": "2026-12-03T08:09:38.831070+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.831070+00:00",
+          "price": 1670.0
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/~VAAAeSwDIJrD-xV/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis na jasnym polu pod zdjęciem Ronaldinho w stroju Barcelony."
+      }
     },
     {
       "id": "ebay:v1|178490281753|0",
@@ -3456,6 +3528,49 @@
       ]
     },
     {
+      "id": "ebay:v1|267656541254|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "shirt",
+      "title": "Ronaldinho — koszulka FC Barcelony 2004/05 nr 10",
+      "url": "https://www.ebay.pl/itm/267656541254",
+      "image": "https://i.ebayimg.com/images/g/zCcAAeSwppNp9ShC/s-l1600.jpg",
+      "price": 123.0,
+      "currency": "GBP",
+      "shipping": 19.96,
+      "fees": 5.13,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Ciemny podpis na złotej cyfrze 1 numeru 10. Sprzedawca wskazuje zakup w second-handzie i nie potwierdza autentyczności. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.989862+00:00",
+      "lastSeen": "2026-12-03T08:09:38.989862+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.989862+00:00",
+          "price": 123.0
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/4m8AAeSwamJp9ShV/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Ciemny podpis na złotej cyfrze 1 numeru 10. Sprzedawca wskazuje zakup w second-handzie i nie potwierdza autentyczności."
+      },
+      "feeQuote": {
+        "value": 5.13,
+        "currency": "GBP",
+        "type": "estimated import fee",
+        "estimated": true,
+        "source": "eBay Browse getItem"
+      }
+    },
+    {
       "id": "ebay:v1|276774797885|0",
       "source": "eBay",
       "player": "zidane",
@@ -3579,6 +3694,49 @@
           "price": 6995.0
         }
       ]
+    },
+    {
+      "id": "ebay:v1|278115529468|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "shirt",
+      "title": "Ronaldinho — koszulka Brazylii nr 7",
+      "url": "https://www.ebay.pl/itm/278115529468",
+      "image": "https://i.ebayimg.com/images/g/ap0AAeSwkwdqJYWv/s-l1600.jpg",
+      "price": 467.4,
+      "currency": "GBP",
+      "shipping": 36.46,
+      "fees": 62.52,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Jasny podpis na ukośnej części zielonej cyfry 7 pod widoczną naklejką. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:39.598174+00:00",
+      "lastSeen": "2026-12-03T08:09:39.598174+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:39.598174+00:00",
+          "price": 467.4
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/ap0AAeSwkwdqJYWv/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Jasny podpis na ukośnej części zielonej cyfry 7 pod widoczną naklejką."
+      },
+      "feeQuote": {
+        "value": 62.52,
+        "currency": "GBP",
+        "type": "estimated import fee",
+        "estimated": true,
+        "source": "eBay Browse getItem"
+      }
     },
     {
       "id": "ebay:v1|278237694666|0",
@@ -3858,6 +4016,42 @@
         "visibleSignature": true,
         "imageUrl": "https://i.ebayimg.com/images/g/UdIAAeSwM2lqjgip/s-l1600.jpg",
         "note": "Czarny odręczny podpis pionowo na żółtej cyfrze1 numeru17 na plecach koszulki Portugalii."
+      }
+    },
+    {
+      "id": "ebay:v1|287684594157|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "shirt",
+      "title": "Ronaldinho — koszulka FC Barcelony, finał Ligi Mistrzów 2006 nr 10",
+      "url": "https://www.ebay.pl/itm/287684594157",
+      "image": "https://i.ebayimg.com/images/g/OUsAAeSwuTxq4MPR/s-l1600.jpg",
+      "price": 600.0,
+      "currency": "EUR",
+      "shipping": 14.49,
+      "fees": null,
+      "sellerCountry": "DE",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Ciemny podpis na złotej cyfrze 1 numeru 10 pod okrągłą naklejką. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:39.488910+00:00",
+      "lastSeen": "2026-12-03T08:09:39.488910+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:39.488910+00:00",
+          "price": 600.0
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/OUsAAeSwuTxq4MPR/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Ciemny podpis na złotej cyfrze 1 numeru 10 pod okrągłą naklejką."
       }
     },
     {
@@ -4447,6 +4641,42 @@
       ]
     },
     {
+      "id": "ebay:v1|318933248837|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "card",
+      "title": "Ronaldinho — Topps Crystal Premium Blue Ice Auto /5",
+      "url": "https://www.ebay.pl/itm/318933248837",
+      "image": "https://i.ebayimg.com/images/g/2xwAAeSwguZqkOaw/s-l1600.jpg",
+      "price": 1999.99,
+      "currency": "EUR",
+      "shipping": 39.99,
+      "fees": null,
+      "sellerCountry": "DE",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Niebieski podpis na jasnym panelu pod portretem Ronaldinho w stroju Barcelony. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.417216+00:00",
+      "lastSeen": "2026-12-03T08:09:38.417216+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.417216+00:00",
+          "price": 1999.99
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/2xwAAeSwguZqkOaw/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis na jasnym panelu pod portretem Ronaldinho w stroju Barcelony."
+      }
+    },
+    {
       "id": "ebay:v1|327383413625|0",
       "source": "eBay",
       "player": "ronaldo",
@@ -4599,6 +4829,42 @@
           "price": 379.99
         }
       ]
+    },
+    {
+      "id": "ebay:v1|336873661094|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "card",
+      "title": "Ronaldinho — Topps Premium PSG Auto 03/10",
+      "url": "https://www.ebay.pl/itm/336873661094",
+      "image": "https://i.ebayimg.com/images/g/JscAAeSwVJFq53sG/s-l1600.jpg",
+      "price": 1800.0,
+      "currency": "EUR",
+      "shipping": 100.0,
+      "fees": null,
+      "sellerCountry": "FR",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Niebieski podpis poniżej portretu Ronaldinho w koszulce PSG. Na dole po prawej numer 03/10. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.379632+00:00",
+      "lastSeen": "2026-12-03T08:09:38.379632+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.379632+00:00",
+          "price": 1800.0
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/JscAAeSwVJFq53sG/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis poniżej portretu Ronaldinho w koszulce PSG. Na dole po prawej numer 03/10."
+      }
     },
     {
       "id": "ebay:v1|356087610495|0",
@@ -5475,6 +5741,42 @@
         "note": "Niebieski odręczny podpis na jasnej holograficznej naklejce pod logo Qatar2022, ponad nazwiskiem Cristiano Ronaldo."
       },
       "signatureReviewRequired": false
+    },
+    {
+      "id": "ebay:v1|377633489822|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "card",
+      "title": "Ronaldinho — Topps Chrome UCC 2024/25 Black Lazer Gold Auto /50",
+      "url": "https://www.ebay.pl/itm/377633489822",
+      "image": "https://i.ebayimg.com/images/g/Z2QAAeSw1ppq8h3N/s-l1600.jpg",
+      "price": 1599.99,
+      "currency": "EUR",
+      "shipping": 21.49,
+      "fees": null,
+      "sellerCountry": "DE",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Niebieski podpis na jasnym polu pod sylwetką Ronaldinho. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.404823+00:00",
+      "lastSeen": "2026-12-03T08:09:38.404823+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.404823+00:00",
+          "price": 1599.99
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/Z2QAAeSw1ppq8h3N/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis na jasnym polu pod sylwetką Ronaldinho."
+      }
     },
     {
       "id": "ebay:v1|377633495581|0",
@@ -7012,6 +7314,42 @@
       }
     },
     {
+      "id": "ebay:v1|880061295129|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "card",
+      "title": "Ronaldinho — Topps Finest UCC 2025/26 True Red Auto 2/5",
+      "url": "https://www.ebay.pl/itm/880061295129",
+      "image": "https://i.ebayimg.com/images/g/XuYAAeSwR8Jqgw6Z/s-l1600.jpg",
+      "price": 999.0,
+      "currency": "GBP",
+      "shipping": 65.0,
+      "fees": null,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Niebieski podpis w jasnym panelu karty pod sylwetką gracza w koszulce Barcelony. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.389972+00:00",
+      "lastSeen": "2026-12-03T08:09:38.389972+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.389972+00:00",
+          "price": 999.0
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/XuYAAeSwR8Jqgw6Z/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis w jasnym panelu karty pod sylwetką gracza w koszulce Barcelony."
+      }
+    },
+    {
       "id": "ebay:v1|900020001541|0",
       "source": "eBay",
       "player": "nazario",
@@ -7254,6 +7592,42 @@
       ]
     },
     {
+      "id": "ebay:v1|920176653689|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "shirt",
+      "title": "Ronaldinho — koszulka Brazylii nr 11",
+      "url": "https://www.ebay.pl/itm/920176653689",
+      "image": "https://i.ebayimg.com/images/g/NSsAAeSweiBrBKUW/s-l1600.jpg",
+      "price": 143.56,
+      "currency": "GBP",
+      "shipping": 40.0,
+      "fees": null,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Ciemny podpis na żółtym materiale po lewej stronie zielonego numeru 11. Inny układ podpisu niż w ofercie 147572829201. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.958313+00:00",
+      "lastSeen": "2026-12-03T08:09:38.958313+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.958313+00:00",
+          "price": 143.56
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/NvwAAeSwLnFrBKUZ/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Ciemny podpis na żółtym materiale po lewej stronie zielonego numeru 11. Inny układ podpisu niż w ofercie 147572829201."
+      }
+    },
+    {
       "id": "ebay:v1|920188230451|0",
       "source": "eBay",
       "player": "ronaldo",
@@ -7363,6 +7737,42 @@
           "price": 299.0
         }
       ]
+    },
+    {
+      "id": "ebay:v1|920206589735|0",
+      "source": "eBay",
+      "player": "ronaldinho",
+      "category": "card",
+      "title": "Ronaldinho — Topps Museum Collection 2025/26 Marbleized Blue Topaz Auto 22/25",
+      "url": "https://www.ebay.pl/itm/920206589735",
+      "image": "https://i.ebayimg.com/images/g/P5EAAeSwRalq9Lwf/s-l1600.jpg",
+      "price": 973.82,
+      "currency": "GBP",
+      "shipping": 30.0,
+      "fees": null,
+      "sellerCountry": "GB",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "evidenceNote": "Niebieski podpis w jasnym panelu u dołu, pod portretem w stroju Barcelony. Wysyłka do Polski wyceniona przez eBay. Autentyczność wymaga niezależnej weryfikacji.",
+      "verifiedAt": null,
+      "firstSeen": "2026-12-03T08:09:38.397864+00:00",
+      "lastSeen": "2026-12-03T08:09:38.397864+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-03T08:09:38.397864+00:00",
+          "price": 973.82
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/P5EAAeSwRalq9Lwf/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis w jasnym panelu u dołu, pod portretem w stroju Barcelony."
+      }
     },
     {
       "id": "fanatics-collect:5c8b594d-c630-417e-b7b1-960ebc151073",
@@ -9660,10 +10070,9 @@
       "checkedAt": "2026-12-03T06:36:03Z",
       "lastSuccessAt": "2026-12-03T06:36:03Z",
       "agent": {
-        "checkedAt": "2026-12-03T07:04:11.107429+00:00",
-        "offers": 40,
-        "scope": "partial",
-        "message": "Sprawdzono 70 identyfikatorów i obejrzano 49 zdjęć głównych oraz 2 dodatkowe. Odrzucono m.in. zdjęcie opisane jako pamiątka CR7, kartę z niespójnymi danymi podpisującego oraz ogłoszenia bez jednoznacznego wariantu. Nie przypisano sprzedaży rekordom 404 ani rekordom ze sprzecznym stanem i datą. W radarze Ibrahimovicia potwierdzono dwa aktualne porównania, a dla koszulki Messiego brakowało zgodnego zestawu. Zapisana koszulka Realu Madryt Ronaldo Nazário potaniała. Trzy zapisane pozycje eBay zwróciły OUT_OF_STOCK z minioną datą zakończenia."
+        "checkedAt": "2026-12-03T08:09:39.598174+00:00",
+        "offers": 11,
+        "message": "Sprawdzono zdjęcia i aktualne szczegóły pierwszych ofert Ronaldinho. Autentyczność podpisów wymaga osobnego potwierdzenia."
       },
       "lastAgentAttempt": {
         "at": "2026-12-03T07:04:11.107429+00:00",
@@ -9936,7 +10345,8 @@
   "favoritePlayers": [
     "zidane",
     "ronaldo",
-    "nazario"
+    "nazario",
+    "ronaldinho"
   ],
   "opportunityDiscovery": {
     "checkedAt": "2026-12-03T06:36:03Z",
