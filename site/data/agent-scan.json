@@ -68,13 +68,13 @@
   },
   "latestDailyScan": {
     "method": "production-api-plus-parallel-agents",
-    "completedAt": "2026-12-02T07:04:40.814679+00:00",
+    "completedAt": "2026-12-03T07:07:33.786999+00:00",
     "status": "partial",
     "scope": "partial",
     "sourceAttempts": 9,
     "sourcesChecked": 9,
-    "acceptedNewOffers": 9,
-    "activeReviewed": 56,
+    "acceptedNewOffers": 4,
+    "activeReviewed": 66,
     "newAlertCandidates": 0,
     "favoritePlayers": [
       "zidane",
@@ -85,21 +85,21 @@
       {
         "source": "eBay",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:01:27.325270+00:00",
+        "checkedAt": "2026-12-03T07:04:11.107429+00:00",
         "scope": "partial",
-        "message": "Sprawdzono 50 identyfikatorów i 39 zdjęć głównych oraz 5 dodatkowych. Dwie oferty oznaczono jako niedostępne po upływie daty zakończenia. Odrzucono m.in. jawną reprodukcję podpisu na koszulce CR7 i kartę Zidane’a z niespójnymi danymi podpisującego. Radar Ibrahimovicia miał dwa aktualne porównania, a zapytanie dla Roberto Baggio nie zwróciło kwalifikujących się kandydatów w sprawdzonym zakresie.",
-        "detailAttempts": 50,
-        "additionalImagesViewed": 5,
-        "mainImagesReviewed": 39,
-        "activeAccepted": 25,
-        "newOffers": 5
+        "message": "Sprawdzono 70 identyfikatorów i obejrzano 49 zdjęć głównych oraz 2 dodatkowe. Odrzucono m.in. zdjęcie opisane jako pamiątka CR7, kartę z niespójnymi danymi podpisującego oraz ogłoszenia bez jednoznacznego wariantu. Nie przypisano sprzedaży rekordom 404 ani rekordom ze sprzecznym stanem i datą. W radarze Ibrahimovicia potwierdzono dwa aktualne porównania, a dla koszulki Messiego brakowało zgodnego zestawu. Zapisana koszulka Realu Madryt Ronaldo Nazário potaniała. Trzy zapisane pozycje eBay zwróciły OUT_OF_STOCK z minioną datą zakończenia.",
+        "detailAttempts": 70,
+        "additionalImagesViewed": 2,
+        "mainImagesReviewed": 49,
+        "activeAccepted": 40,
+        "newOffers": 4
       },
       {
         "source": "COMC",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:04:28.232189+00:00",
+        "checkedAt": "2026-12-03T07:07:20.407795+00:00",
         "scope": "partial",
-        "message": "Zidane Prizm 339873322 podrożała z 220,10 USD do 231,10 USD. Z wysyłką od 972.95 zł przed nieustalonym importem. Select 332557022 od 1177.90 zł.",
+        "message": "Zidane Prizm 339873322 nadal 231,10 USD. Z wysyłką od 973.64 zł przed nieustalonym importem. Select 332557022 od 1178.74 zł.",
         "activeAccepted": 2,
         "detailPagesChecked": 2,
         "actualImagesViewed": 2,
@@ -108,10 +108,10 @@
       {
         "source": "Catawiki",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:02:04+00:00",
+        "checkedAt": "2026-12-03T07:05:52+00:00",
         "scope": "partial",
-        "message": "Koszulkę Portugalii Cristiano Ronaldo sprzedano za 1049 EUR. Licytacja koszulki Brazylii Ronaldo Nazário zakończona bez potwierdzenia sprzedaży. Inter i Juventus nadal aktywne, oba po 900 EUR bieżącej stawki.",
-        "detailAttempts": 4,
+        "message": "Inter i Juventus nadal po 900 EUR bieżącej stawki. Obie aukcje kończą się 3 grudnia, odpowiednio o 18:01 i 19:03 czasu polskiego. Dodatkowa koszulka Zidane’a bez dowodu autografu.",
+        "detailAttempts": 3,
         "activeAccepted": 2,
         "actualSignaturePhotosViewed": 2,
         "newAccepted": 0
@@ -119,7 +119,7 @@
       {
         "source": "Allegro Lokalnie",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:02:04+00:00",
+        "checkedAt": "2026-12-03T07:05:52+00:00",
         "scope": "partial",
         "message": "Koszulka Realu Cristiano Ronaldo nadal kosztuje 2690 zł plus 37 zł dostawy. Przegląd nie wykazał nowych kwalifikujących się ogłoszeń.",
         "detailAttempts": 1,
@@ -130,7 +130,7 @@
       {
         "source": "All Star Signings",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:02:24.402Z",
+        "checkedAt": "2026-12-03T07:04:48.422Z",
         "scope": "partial",
         "message": "Potwierdzono dostępność oraz ceny 7 zapisanych wariantów i obejrzano zdjęcia. Wszystkie ceny bez zmian, Juventus Zidane 489,99 GBP. Publiczny katalog zwrócił 16 wyników dla Zidane’a, 0 dla Cristiano Ronaldo i 2 dla Ronaldo Nazário. Zapytania z Topps i Panini nie zwróciły kart. Wysyłka międzynarodowa bez potwierdzenia trasy do Polski i kosztów.",
         "detailAttempts": 7,
@@ -141,18 +141,18 @@
       {
         "source": "Icons.com",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:02:24.402Z",
+        "checkedAt": "2026-12-03T07:04:48.422Z",
         "scope": "partial",
-        "message": "Potwierdzono w Chrome stan, ceny i zdjęcia 7 zapisanych SKU i jednego nowego. 5 aktywnych po kontroli. Zapisane ceny bez zmian. Koszulka Ronaldo Nazário Inter I5161D wyprzedana; Brazylia I2066D i Real Madryt I2073D nadal wyprzedane. Zidane France Classic 5→4 sztuki, Hero 4→3. Nowa wyjazdowa Barcelona Nazário 1995–97 za 850 GBP. Pierwsze 29 pozycji w każdej z trzech kategorii. W pierwszych wynikach dla Cristiano były także przedsprzedaże. Wysyłka światowa deklarowana, bez potwierdzenia kosztu dostawy i importu do Polski.",
+        "message": "Potwierdzono w Chrome stan, ceny i zdjęcia 8 zapisanych ofert. Pięć aktywnych, trzy nadal wyprzedane: Ronaldo Nazário Brazylia, Real Madryt i Inter. Zidane France Classic 4 sztuki, Hero 3, Nazário Barcelona 2025/26 2; Barcelona 1995–97 i CR7 Manchester United 2008 również dostępne. Zapisane ceny bez zmian. Sprawdzono pierwsze wyniki w trzech kategoriach. Strony pokazały po 29 kafelków, w tym przedsprzedaże i inne warianty opraw. Wysyłka światowa deklarowana, koszt dostawy do Polski i import niepotwierdzone.",
         "detailAttempts": 8,
         "mainImagesViewed": 8,
         "activeAccepted": 5,
-        "newOffers": 1
+        "newOffers": 0
       },
       {
         "source": "OLX",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:04:28.232189+00:00",
+        "checkedAt": "2026-12-03T07:07:20.407795+00:00",
         "scope": "partial",
         "message": "CR7 1061625212 nadal aktywne na OLX za 2 690 zł z Przesyłką OLX, zdublowane w Allegro Lokalnie i pominięte w rankingu. Trzy historyczne ogłoszenia nadal HTTP 410.",
         "activeAccepted": 0,
@@ -163,18 +163,18 @@
       {
         "source": "Vinted",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:04:28.232189+00:00",
+        "checkedAt": "2026-12-03T07:07:20.407795+00:00",
         "scope": "partial",
-        "message": "Trzy nowe karty z widocznym podpisem powyżej 1 000 zł. Obserwowane CR7 i Zidane pozostają Kup teraz, od 209,66 zł i 304,08 zł przed potwierdzeniem konkretnej dostawy. Brak spadków spełniających oba progi 10% oraz 100 zł.",
-        "activeAccepted": 12,
+        "message": "Obserwowana karta CR7 Panini od 167,36 zł. Naklejka Zidane’a sprzedana, a inna karta Zidane’a niedostępna. Bez nowych ofert kwalifikujących się poniżej 1 000 zł i bez spadków spełniających oba progi 10% oraz 100 zł.",
+        "activeAccepted": 7,
         "detailPagesChecked": 33,
-        "actualImagesViewed": 17,
-        "newAccepted": 3
+        "actualImagesViewed": 12,
+        "newAccepted": 0
       },
       {
         "source": "Allegro",
         "status": "agent_checked",
-        "checkedAt": "2026-12-02T07:02:04+00:00",
+        "checkedAt": "2026-12-03T07:05:52+00:00",
         "scope": "partial",
         "message": "Aktywna aukcja koszulki Realu Cristiano Ronaldo nadal 2750 zł plus 40 zł dostawy. Dwie pozostałe aukcje zakończone z kwotami 2870 i 3499 zł. Zapisany Topps CR7 kosztuje 7199,95 zł plus 34,99 zł dostawy. Przegląd zwykłych ofert nie znalazł dodatkowej kwalifikującej się karty.",
         "detailAttempts": 4,
@@ -184,8 +184,8 @@
       }
     ],
     "ebayApi": {
-      "collectedAt": "2026-12-02T06:34:27Z",
-      "candidates": 2098,
+      "collectedAt": "2026-12-03T06:36:03Z",
+      "candidates": 2093,
       "players": 28
     },
     "verifiedPriceDeviations": 0,
