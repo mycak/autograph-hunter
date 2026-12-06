@@ -68,14 +68,14 @@
   },
   "latestDailyScan": {
     "method": "production-api-plus-parallel-agents",
-    "completedAt": "2026-12-05T07:11:12.205517+00:00",
+    "completedAt": "2026-12-06T07:06:49.810028+00:00",
     "status": "partial",
     "scope": "partial",
     "sourceAttempts": 9,
     "sourcesChecked": 9,
-    "acceptedNewOffers": 17,
-    "activeReviewed": 61,
-    "newAlertCandidates": 1,
+    "acceptedNewOffers": 29,
+    "activeReviewed": 123,
+    "newAlertCandidates": 0,
     "favoritePlayers": [
       "zidane",
       "ronaldo",
@@ -86,21 +86,21 @@
       {
         "source": "eBay",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:09:59.270036+00:00",
+        "checkedAt": "2026-12-06T07:06:49.052608+00:00",
         "scope": "partial",
-        "message": "Sprawdzono 70 wywołań szczegółów eBay, w tym 4 kontrole wariantu i sprzedawców. Obejrzano 49 zdjęć głównych i 35 dodatkowych. Odrzucono m.in. drukowany podpis na naklejce Panini Autógrafos, przedmioty spoza zakresu i oferty po terminie. W radarze pozostały dwa porównania Ibrahimovicia; trzeci sprzedawca w opisie wyklucza wysyłkę międzynarodową. Porównania Figo obejmowały różny grading lub brak podpisu.",
-        "detailAttempts": 70,
-        "additionalImagesViewed": 35,
-        "mainImagesReviewed": 49,
-        "activeAccepted": 29,
-        "newOffers": 13
+        "message": "Sprawdzono 131 identyfikatorów szczegółów eBay, 100 zdjęć głównych i 15 dodatkowych. Osobno szukano kart Topps i Panini Ronaldinho oraz jego koszulek. W rankingu uwzględniono tylko oferty po kontroli podpisu. Czerwona koszulka Cristiano w ofercie 920215091632 ma aktualnie wyłącznie licytację. W radarze zostały dwa porównania Ibrahimovicia z dostawą do Polski. Przy kartach Roberto Carlosa wystąpił duplikat LB-RC 103/150, a BB-RC ma inny numer karty.",
+        "detailAttempts": 131,
+        "additionalImagesViewed": 15,
+        "mainImagesReviewed": 100,
+        "activeAccepted": 83,
+        "newOffers": 23
       },
       {
         "source": "COMC",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:10:32.796470+00:00",
+        "checkedAt": "2026-12-06T07:04:58.812944+00:00",
         "scope": "partial",
-        "message": "Zidane Prizm 339873322 nadal 231,10 USD, z wysyłką od 982.39 zł przed importem. Zidane Select i Ronaldinho Topps Dynasty nadal dostępne, bez zmiany cen w USD.",
+        "message": "Zidane Club Legends 339873322 pozostaje dostępny za 231,10 USD, 982,39 zł ze standardową wysyłką przed ewentualnymi kosztami importu. Ceny wszystkich trzech egzemplarzy stabilne.",
         "activeAccepted": 3,
         "detailPagesChecked": 3,
         "actualImagesViewed": 3,
@@ -109,18 +109,18 @@
       {
         "source": "Catawiki",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:09:24+00:00",
+        "checkedAt": "2026-12-06T07:06:00+00:00",
         "scope": "partial",
-        "message": "Aukcja koszulki Brazylii Nazário zamknięta bez potwierdzenia sprzedaży. Trzy nowe aukcje z widocznymi podpisami: dwie koszulki Barcelony Ronaldinho oraz koszulka Manchesteru United Cristiano Ronaldo.",
-        "detailAttempts": 7,
+        "message": "Trzy obserwowane aukcje aktywne. Stawki 134 EUR za koszulkę Manchesteru United Cristiano Ronaldo oraz 3 i 155 EUR za koszulki Barcelony Ronaldinho.",
+        "detailAttempts": 3,
         "activeAccepted": 3,
         "actualSignaturePhotosViewed": 3,
-        "newAccepted": 3
+        "newAccepted": 0
       },
       {
         "source": "Allegro Lokalnie",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:09:24+00:00",
+        "checkedAt": "2026-12-06T07:06:00+00:00",
         "scope": "partial",
         "message": "Koszulka Realu Cristiano Ronaldo nadal kosztuje 2690 zł plus 37 zł dostawy. Wyniki nie ujawniły dodatkowych kwalifikujących się ofert.",
         "detailAttempts": 1,
@@ -131,7 +131,7 @@
       {
         "source": "All Star Signings",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:08:00.599Z",
+        "checkedAt": "2026-12-06T07:03:05.457Z",
         "scope": "partial",
         "message": "Potwierdzono dostępność oraz ceny 7 zapisanych wariantów i obejrzano zdjęcia. Wszystkie ceny bez zmian, Juventus Zidane 489,99 GBP. Publiczny katalog zwrócił 16 wyników dla Zidane’a, 0 dla Cristiano Ronaldo, 2 dla Ronaldo Nazário i 0 dla Ronaldinho. Zapytania z Topps i Panini nie zwróciły kart. Wysyłka międzynarodowa bez potwierdzenia trasy do Polski i kosztów.",
         "detailAttempts": 7,
@@ -142,7 +142,7 @@
       {
         "source": "Icons.com",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:08:00.599Z",
+        "checkedAt": "2026-12-06T07:03:05.457Z",
         "scope": "partial",
         "message": "Potwierdzono w Chrome stan, ceny i zdjęcia 8 zapisanych ofert. Pięć aktywnych, trzy nadal wyprzedane: Ronaldo Nazário Brazylia, Real Madryt i Inter. Zidane France Classic i Hero po 3 sztuki, Nazário Barcelona 2025/26 2; Barcelona 1995–97 i CR7 Manchester United 2008 również dostępne. Zapisane ceny bez zmian. Dla Ronaldinho sprawdzono 29 pierwszych kafelków w filtrowanej kategorii 95 koszulek. Żadna widoczna podpisana koszulka Ronaldinho z pierwszej strony filtra nie była dostępna. Potwierdzono ponownie wyprzedanie Ronaldinho Brazylia 2026 Deluxe I5799D i Barcelona 2025/26 Classic I5403CF bezpośrednio na stronach tych wariantów. Wysyłka światowa deklarowana, koszt dostawy do Polski i import niepotwierdzone.",
         "detailAttempts": 10,
@@ -153,9 +153,9 @@
       {
         "source": "OLX",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:10:32.796470+00:00",
+        "checkedAt": "2026-12-06T07:04:58.812944+00:00",
         "scope": "partial",
-        "message": "Ronaldinho Chorzów nadal 900 zł z Przesyłką OLX, druga koszulka 1850 zł. Vinted Chorzów to ten sam egzemplarz. CR7 1061625212 nadal 2690 zł w źródle i duplikat Allegro Lokalnie. Bez nowej oferty pod progiem.",
+        "message": "Dwie podpisane koszulki Ronaldinho pozostają dostępne. Wariant z Chorzowa za 900 zł to ta sama sztuka co na Vinted.",
         "activeAccepted": 2,
         "detailPagesChecked": 7,
         "actualImagesViewed": 3,
@@ -164,29 +164,29 @@
       {
         "source": "Vinted",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:10:32.796470+00:00",
+        "checkedAt": "2026-12-06T07:04:58.812944+00:00",
         "scope": "partial",
-        "message": "Obserwowana karta CR7 Panini od 168,12 zł. R9 PSV sprzedana. Slab Zidane PSA 131490802 ponownie wystawiony z innym ID i niższą ceną. Żadna nowa odrębna oferta pod 1000 zł.",
-        "activeAccepted": 9,
+        "message": "Znana karta CR7 pozostaje od 168,12 zł. Najtańsza z pięciu kontrolowanych kart Zidane’a kosztuje od 1042,85 zł po ochronie i wyświetlanej wysyłce. Bez nowej odrębnej oferty poniżej 1000 zł.",
+        "activeAccepted": 11,
         "detailPagesChecked": 13,
-        "actualImagesViewed": 12,
-        "newAccepted": 1
+        "actualImagesViewed": 13,
+        "newAccepted": 0
       },
       {
         "source": "Allegro",
         "status": "agent_checked",
-        "checkedAt": "2026-12-05T07:09:24+00:00",
+        "checkedAt": "2026-12-06T07:06:00+00:00",
         "scope": "partial",
-        "message": "Aktywna aukcja koszulki Realu Cristiano Ronaldo nadal 2750 zł plus 40 zł dostawy. Dwie pozostałe aukcje zakończone z kwotami 2870 i 3499 zł. Zapisany Topps CR7 kosztuje 7199,95 zł plus 34,99 zł dostawy. Przegląd zwykłych ofert dla czterech piłkarzy nie ujawnił dodatkowej kwalifikującej się karty.",
-        "detailAttempts": 4,
-        "activeAccepted": 2,
-        "actualSignaturePhotosViewed": 2,
-        "newAccepted": 0
+        "message": "Sześć nowych aukcji z podpisem widocznym na zdjęciu. Cztery koszulki Ronaldinho i dwie Cristiano Ronaldo. Zapisana aukcja koszulki Realu Cristiano Ronaldo ma bieżącą stawkę 2800 zł i dostawę 40 zł. Zapisana karta Topps CR7 bez zmiany. Zwykłe wyszukiwania kart nie ujawniły dodatkowych kwalifikujących się ofert.",
+        "detailAttempts": 12,
+        "activeAccepted": 8,
+        "actualSignaturePhotosViewed": 8,
+        "newAccepted": 6
       }
     ],
     "ebayApi": {
-      "collectedAt": "2026-12-05T06:23:20Z",
-      "candidates": 2122,
+      "collectedAt": "2026-12-06T06:23:17Z",
+      "candidates": 2121,
       "players": 28
     },
     "verifiedPriceDeviations": 0,
