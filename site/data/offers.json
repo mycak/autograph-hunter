@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:11:12.298Z",
+  "updatedAt": "2026-12-06T06:23:17Z",
   "rates": {
     "date": "2026-12-04",
     "values": {
@@ -11972,9 +11972,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 2122 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-05T06:23:20Z",
-      "lastSuccessAt": "2026-12-05T06:23:20Z",
+      "message": "Browse API: 2121 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-06T06:23:17Z",
+      "lastSuccessAt": "2026-12-06T06:23:17Z",
       "agent": {
         "checkedAt": "2026-12-05T07:09:59.270036+00:00",
         "offers": 29,
@@ -12256,19 +12256,10 @@
     "ronaldinho"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-05T06:23:20Z",
+    "checkedAt": "2026-12-06T06:23:17Z",
     "playersSearched": 28,
-    "candidates": 2122,
+    "candidates": 2121,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-05T07:11:12.205517+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "figo",
-      "kaka",
-      "pele"
-    ],
-    "message": "2122 tropów Browse API dla 28 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
