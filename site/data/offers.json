@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:06:49.908Z",
+  "updatedAt": "2026-12-07T06:34:32Z",
   "rates": {
     "date": "2026-12-04",
     "values": {
@@ -13478,9 +13478,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 2121 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-06T06:23:17Z",
-      "lastSuccessAt": "2026-12-06T06:23:17Z",
+      "message": "Browse API: 2115 kandydatów dla 28 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-07T06:34:32Z",
+      "lastSuccessAt": "2026-12-07T06:34:32Z",
       "agent": {
         "checkedAt": "2026-12-06T07:06:49.052608+00:00",
         "offers": 83,
@@ -13762,19 +13762,10 @@
     "ronaldinho"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-06T06:23:17Z",
+    "checkedAt": "2026-12-07T06:34:32Z",
     "playersSearched": 28,
-    "candidates": 2121,
+    "candidates": 2115,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-06T07:06:49.810028+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "roberto-carlos",
-      "messi",
-      "henry"
-    ],
-    "message": "2121 tropów Browse API dla 28 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
