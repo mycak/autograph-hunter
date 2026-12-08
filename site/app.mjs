@@ -8,6 +8,42 @@ const STORAGE='autograph-hunter:v1';
 let server,data,local=false,comparisons={schemaVersion:1,comparisons:[]},comparisonError=null;
 const shirtNumbers={zidane:'05',ronaldo:'07',nazario:'09',ronaldinho:'10'};
 const boardCategories=[['card','KARTY TOPPS / PANINI'],['shirt','PODPISANE KOSZULKI']];
+const previewSize = 3;
+const expandedLists = new Set();
+const listSettingsKey = 'autograph-hunter:expanded-lists:v1';
+try {
+  const saved = JSON.parse(localStorage.getItem(listSettingsKey));
+  if (Array.isArray(saved)) {
+    for (const id of saved) if (typeof id === 'string') expandedLists.add(id);
+  }
+} catch { /* Use the default preview when preferences are unavailable. */ }
+
+function offerList(id, items, renderItem) {
+  const expanded = expandedLists.has(id);
+  const visible = expanded ? items : items.slice(0, previewSize);
+  const rows = visible.map(renderItem).join('');
+  if (items.length <= previewSize) return rows;
+  const label = expanded ? 'Zwiń do 3 pozycji' : `Pokaż wszystkie (${items.length})`;
+  return rows + `<button type="button" class="history-button" data-toggle-list="${id}" aria-controls="${id}" aria-expanded="${expanded}">${label}</button>`;
+}
+
+function handleListClick(event) {
+  const button = event.target.closest('[data-toggle-list]');
+  if (!button) {
+    const history = event.target.closest('[data-history]');
+    if (history) showHistory(history.dataset.history);
+    return;
+  }
+  const id = button.dataset.toggleList;
+  if (expandedLists.has(id)) expandedLists.delete(id);
+  else expandedLists.add(id);
+  try {
+    localStorage.setItem(listSettingsKey, JSON.stringify([...expandedLists]));
+  } catch { /* Keep the choice for this page session. */ }
+  if (id === 'opportunity-list') renderOpportunities();
+  else render();
+  $(id).querySelector('[data-toggle-list]').focus({preventScroll:true});
+}
 function filters(){const f=new FormData($('filters'));return {search:f.get('search'),source:f.get('source'),auth:f.get('auth'),saleType:f.get('saleType'),sort:f.get('sort'),pl:f.has('pl'),eu:f.has('eu'),newOnly:f.has('newOnly'),dropOnly:f.has('dropOnly')};}
 function offerHtml(o,index){
   const cost=amount(o,data.rates?.values),d=drop(o);
@@ -20,7 +56,7 @@ function renderOpportunities(){
   if(form.elements.player.innerHTML!==options){form.elements.player.innerHTML=options;form.elements.player.value=players.includes(selected)?selected:'all';}
   const max=f.get('maxPLN'),filtered=opportunities(data,comparisons,{player:form.elements.player.value,category:f.get('category'),auth:f.get('auth'),maxPLN:max!==''?Number(max):null});
   $('opportunity-status').textContent=comparisonError?'Porównania są chwilowo niedostępne. Rankingi ulubionych poniżej nadal działają.':`${filtered.length} ${filtered.length===1?'oferta spełnia':'ofert spełnia'} warunki.${comparisons.checkedAt?' Ostatnia kontrola: '+date(comparisons.checkedAt)+'.':''}`;
-  $('opportunity-list').innerHTML=filtered.length?filtered.map(({offer:o,comparison:c,peers,cost,reference,discount,cheapestDiscount,saving},i)=>`<article class="opportunity-card"><header><span class="badge drop">−${Math.floor(discount)}% wobec ${c.basis==='sold'?'sprzedaży':'mediany ofert'}</span><h3>${esc(PLAYERS[o.player])}</h3></header>${offerHtml(o,i)}<div class="comparison-summary"><p>Mediana ${c.basis==='sold'?'potwierdzonych sprzedaży':'cen ofertowych'}: <strong>${cost.complete?'':'od '}${price(reference)}</strong></p><p>Różnica wobec mediany: ${price(saving)} · ${Math.floor(cheapestDiscount)}% poniżej najtańszego porównania.</p><details><summary>Porównania i zgodność (${peers.length})</summary><p>${esc(c.matchDescription)}</p><ul>${peers.map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${price(amount(p,data.rates?.values).pln)} — ${c.basis==='sold'?'sprzedaż':'oferta eBay'}</a><span> · kontrola ${date(p.checkedAt)}</span><p>${esc(p.matchNote)}</p></li>`).join('')}</ul><p>${cost.complete?'Uwzględniono zapisane koszty dostawy i opłat.':'Nieznane opłaty, w tym import, nie są uwzględnione; porównujemy zgodny zakres kosztów.'}</p></details></div></article>`).join(''):`<div class="opportunity-empty"><strong>${all.length?'Brak okazji spełniających te filtry.':'Brak potwierdzonych odchyleń ceny.'}</strong><p>${all.length?'Zmień filtry, aby zobaczyć pozostałe przedmioty.':'Pokażemy tu wyłącznie przedmioty spełniające warunki porównania. Oferty bez wystarczających dowodów cenowych nie trafiają do tej sekcji.'}</p></div>`;
+  $('opportunity-list').innerHTML=filtered.length?offerList('opportunity-list',filtered,({offer:o,comparison:c,peers,cost,reference,discount,cheapestDiscount,saving},i)=>`<article class="opportunity-card"><header><span class="badge drop">−${Math.floor(discount)}% wobec ${c.basis==='sold'?'sprzedaży':'mediany ofert'}</span><h3>${esc(PLAYERS[o.player])}</h3></header>${offerHtml(o,i)}<div class="comparison-summary"><p>Mediana ${c.basis==='sold'?'potwierdzonych sprzedaży':'cen ofertowych'}: <strong>${cost.complete?'':'od '}${price(reference)}</strong></p><p>Różnica wobec mediany: ${price(saving)} · ${Math.floor(cheapestDiscount)}% poniżej najtańszego porównania.</p><details><summary>Porównania i zgodność (${peers.length})</summary><p>${esc(c.matchDescription)}</p><ul>${peers.map(p=>`<li><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${price(amount(p,data.rates?.values).pln)} — ${c.basis==='sold'?'sprzedaż':'oferta eBay'}</a><span> · kontrola ${date(p.checkedAt)}</span><p>${esc(p.matchNote)}</p></li>`).join('')}</ul><p>${cost.complete?'Uwzględniono zapisane koszty dostawy i opłat.':'Nieznane opłaty, w tym import, nie są uwzględnione; porównujemy zgodny zakres kosztów.'}</p></details></div></article>`):`<div class="opportunity-empty"><strong>${all.length?'Brak okazji spełniających te filtry.':'Brak potwierdzonych odchyleń ceny.'}</strong><p>${all.length?'Zmień filtry, aby zobaczyć pozostałe przedmioty.':'Pokażemy tu wyłącznie przedmioty spełniające warunki porównania. Oferty bez wystarczających dowodów cenowych nie trafiają do tej sekcji.'}</p></div>`;
 }
 function render(){
   renderOpportunities();
@@ -45,7 +81,7 @@ function render(){
     const num=shirtNumbers[player];
     const offers=ranked(data,{...f,player,category}),hasAny=data.offers.some(o=>o.player===player&&o.category===category);
     const query=`${PLAYERS[player]} ${category==='card'?'(Topps,Panini) autograph':'signed jersey'}`;
-    return `<section id="${player}-${category}" class="board" aria-label="${PLAYERS[player]} — ${label}"><header class="board-header">${num?`<span class="board-num">${num}</span>`:''}<div class="board-title"><h3>${PLAYERS[player]}</h3><p>${label}</p></div><span class="board-count">${offers.length} / 10</span></header>${offers.length?offers.map(offerHtml).join(''):`<div class="empty"><div class="empty-icon" aria-hidden="true">${category==='card'?'▤':'♜'}</div><strong>${hasAny?'Brak ofert spełniających filtry':'Czekamy na pierwszy egzemplarz.'}</strong><p>${hasAny?'Zmień filtry lub zaktualizuj dane. Pokazujemy świeże oferty zgodne z wybranymi filtrami. Zaznacz „Dostawa do Polski”, aby ograniczyć wyniki do ofert z potwierdzoną dostawą.':player==='nazario'?'Oferty R9 pojawią się po pierwszym skanie cen, dostawy i zdjęć podpisów.':'Tutaj pojawi się ranking prawdziwych ofert. Bez przykładowych cen i fikcyjnych ogłoszeń.'}</p><a href="https://www.ebay.pl/sch/i.html?_nkw=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">Szukaj ręcznie na eBay ↗</a></div>`}</section>`;
+    return `<section id="${player}-${category}" class="board" aria-label="${PLAYERS[player]} — ${label}"><header class="board-header">${num?`<span class="board-num">${num}</span>`:''}<div class="board-title"><h3>${PLAYERS[player]}</h3><p>${label}</p></div><span class="board-count">${offers.length} / 10</span></header>${offers.length?offerList(`${player}-${category}`,offers,offerHtml):`<div class="empty"><div class="empty-icon" aria-hidden="true">${category==='card'?'▤':'♜'}</div><strong>${hasAny?'Brak ofert spełniających filtry':'Czekamy na pierwszy egzemplarz.'}</strong><p>${hasAny?'Zmień filtry lub zaktualizuj dane. Pokazujemy świeże oferty zgodne z wybranymi filtrami. Zaznacz „Dostawa do Polski”, aby ograniczyć wyniki do ofert z potwierdzoną dostawą.':player==='nazario'?'Oferty R9 pojawią się po pierwszym skanie cen, dostawy i zdjęć podpisów.':'Tutaj pojawi się ranking prawdziwych ofert. Bez przykładowych cen i fikcyjnych ogłoszeń.'}</p><a href="https://www.ebay.pl/sch/i.html?_nkw=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">Szukaj ręcznie na eBay ↗</a></div>`}</section>`;
   })).join('');
   $('source-list').innerHTML=(data.sources??[]).map(s=>`<article class="source"><h3>${safeUrl(s.url)?`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`:esc(s.name)}</h3><span class="source-status ${s.status==='ok'||s.agent?'ok':''}">${s.agent?'● Skan agentowy':s.status==='ok'?'● Sprawdzono':s.status==='agent_scheduled'?'◷ Zaplanowany skan agentowy':s.status==='error'?'● Błąd pobierania':s.status==='credentials_required'?'○ Wymaga kluczy API':'○ Import ręczny'}</span>${s.agent?`<p>${esc(s.agent.message)} Ostatnia kontrola: ${date(s.agent.checkedAt)}.</p>`:''}<p>${esc(s.message??'Nie podłączono automatycznej integracji.')}</p>${s.checkedAt?`<p>Próba API: ${date(s.checkedAt)}</p>`:''}${s.lastSuccessAt?`<p>Udany skan API: ${date(s.lastSuccessAt)}</p>`:''}</article>`).join('');
 }
@@ -61,8 +97,8 @@ $('filters').addEventListener('reset',()=>setTimeout(()=>data&&render(),0));
 $('filters').addEventListener('submit',e=>e.preventDefault());
 $('opportunity-filters').addEventListener('input',()=>data&&renderOpportunities());
 $('opportunity-filters').addEventListener('submit',e=>e.preventDefault());
-$('opportunity-list').addEventListener('click',e=>{const b=e.target.closest('[data-history]');if(b)showHistory(b.dataset.history);});
-$('boards').addEventListener('click',e=>{const b=e.target.closest('[data-history]');if(b)showHistory(b.dataset.history);});
+$('opportunity-list').addEventListener('click',handleListClick);
+$('boards').addEventListener('click',handleListClick);
 $('import-open').addEventListener('click',()=>$('import-dialog').showModal());
 $('show-candidates').addEventListener('click',()=>{ $('filters').elements.auth.value='all';render();$('rankings').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); });
 $('import-file').addEventListener('change',async e=>{
