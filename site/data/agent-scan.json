@@ -406,5 +406,51 @@
     "acceptedNewOffers": 3,
     "newAlerts": 0,
     "note": "Ponowiono wyłącznie Vinted i Icons.com. Brak błędu 403 w Chrome. Widoczność podpisów nie oznacza niezależnej weryfikacji autentyczności. Dostawa PL i pełne koszty niepotwierdzone; brak nowej oferty poniżej 800 PLN."
+  },
+  "latestMarceloScan": {
+    "checkedAt": "2026-12-09T08:37:45.647474+00:00",
+    "player": "marcelo",
+    "offers": 10,
+    "sources": {
+      "eBay": {
+        "status": "agent_checked",
+        "offers": 5
+      },
+      "COMC": {
+        "status": "agent_checked",
+        "offers": 1
+      },
+      "Catawiki": {
+        "status": "partial",
+        "offers": 0,
+        "note": "Nie potwierdzono aktywnej aukcji."
+      },
+      "Allegro Lokalnie": {
+        "status": "agent_checked",
+        "offers": 1
+      },
+      "All Star Signings": {
+        "status": "agent_checked",
+        "offers": 0
+      },
+      "Icons.com": {
+        "status": "partial",
+        "offers": 0,
+        "note": "Odczyt katalogu zablokowany. Sprawdzono indeks publiczny."
+      },
+      "OLX": {
+        "status": "agent_checked",
+        "offers": 0
+      },
+      "Vinted": {
+        "status": "agent_checked",
+        "offers": 3
+      },
+      "Allegro": {
+        "status": "partial",
+        "offers": 0,
+        "note": "Ograniczony dostęp do list zwykłych i charytatywnych. Sprawdzono dostępne szczegóły."
+      }
+    }
   }
 }

@@ -4,7 +4,8 @@
     "zidane",
     "ronaldo",
     "nazario",
-    "ronaldinho"
+    "ronaldinho",
+    "marcelo"
   ],
   "players": {
     "zidane": {
@@ -233,6 +234,16 @@
         "Buffon"
       ],
       "group": "value-legends"
+    },
+    "marcelo": {
+      "name": "Marcelo Vieira",
+      "query": "Marcelo",
+      "aliases": [
+        "Marcelo Vieira",
+        "Marcelo",
+        "Marcelo da Silva"
+      ],
+      "group": "legends"
     }
   },
   "categories": [
@@ -273,7 +284,8 @@
     "modric",
     "rooney",
     "gerrard",
-    "buffon"
+    "buffon",
+    "marcelo"
   ],
   "discoveryMaxResultsPerCategory": 200,
   "opportunityRules": {

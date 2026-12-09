@@ -1,4 +1,4 @@
-import {validate,ranked,PLAYERS,AUTH,amount,isNew,isFresh,drop,safeUrl,isUnderBudget,FAVORITE_PLAYERS} from './core.mjs?v=20261203-ronaldinho';
+import {validate,ranked,PLAYERS,AUTH,amount,isNew,isFresh,drop,safeUrl,isUnderBudget,FAVORITE_PLAYERS} from './core.mjs?v=20261209-marcelo';
 import {opportunities,validateComparisons} from './opportunities.mjs?v=20261121-opportunities';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -6,9 +6,9 @@ const date=s=>Number.isFinite(Date.parse(s))?new Intl.DateTimeFormat('pl-PL',{da
 const price=(n,c='PLN')=>new Intl.NumberFormat('pl-PL',{style:'currency',currency:c}).format(n);
 const STORAGE='autograph-hunter:v1';
 let server,data,local=false,comparisons={schemaVersion:1,comparisons:[]},comparisonError=null;
-const shirtNumbers={zidane:'05',ronaldo:'07',nazario:'09',ronaldinho:'10'};
+const shirtNumbers={zidane:'05',ronaldo:'07',nazario:'09',ronaldinho:'10',marcelo:'12'};
 const boardCategories=[['card','KARTY TOPPS / PANINI'],['shirt','PODPISANE KOSZULKI']];
-const previewSize = 3;
+const previewSize = 2;
 const expandedLists = new Set();
 const listSettingsKey = 'autograph-hunter:expanded-lists:v1';
 try {
@@ -18,13 +18,21 @@ try {
   }
 } catch { /* Use the default preview when preferences are unavailable. */ }
 
+const chevron = '<span class="list-chevron" aria-hidden="true"></span>';
+
 function offerList(id, items, renderItem) {
+  const collapsible = items.length > previewSize;
   const expanded = expandedLists.has(id);
   const visible = expanded ? items : items.slice(0, previewSize);
-  const rows = visible.map(renderItem).join('');
-  if (items.length <= previewSize) return rows;
-  const label = expanded ? 'Zwiń do 3 pozycji' : `Pokaż wszystkie (${items.length})`;
-  return rows + `<button type="button" class="history-button" data-toggle-list="${id}" aria-controls="${id}" aria-expanded="${expanded}">${label}</button>`;
+  const rows = visible.map((item, index) => {
+    const row = renderItem(item,index);
+    return collapsible && !expanded && index === previewSize - 1
+      ? `<div class="offer-preview" inert>${row}</div>`
+      : row;
+  }).join('');
+  if (!collapsible) return rows;
+  const label = expanded ? 'Zwiń do 2 pozycji' : `Pokaż wszystkie (${items.length})`;
+  return `<div class="offer-list-rows" id="${id}-rows">${rows}</div><button type="button" class="list-toggle" data-toggle-list="${id}" aria-controls="${id}-rows" aria-expanded="${expanded}">${label}${chevron}</button>`;
 }
 
 function handleListClick(event) {
@@ -42,7 +50,8 @@ function handleListClick(event) {
   } catch { /* Keep the choice for this page session. */ }
   if (id === 'opportunity-list') renderOpportunities();
   else render();
-  $(id).querySelector('[data-toggle-list]').focus({preventScroll:true});
+  const selector = button.classList.contains('board-header-toggle') ? '.board-header-toggle' : '.list-toggle';
+  $(id).querySelector(selector)?.focus({preventScroll: selector === '.board-header-toggle'});
 }
 function filters(){const f=new FormData($('filters'));return {search:f.get('search'),source:f.get('source'),auth:f.get('auth'),saleType:f.get('saleType'),sort:f.get('sort'),pl:f.has('pl'),eu:f.has('eu'),newOnly:f.has('newOnly'),dropOnly:f.has('dropOnly')};}
 function offerHtml(o,index){
@@ -78,10 +87,12 @@ function render(){
   $('notice').textContent=local?'Oglądasz lokalny import zapisany w tej przeglądarce. Dane serwera pozostają bez zmian.':working?'Dane z ostatniego skanu. Ocena podpisu wymaga oddzielnej weryfikacji; sprawdź status każdego źródła poniżej.':active.length?'Wczytano oferty z importu. Automatyczne pobieranie nie jest aktywne; aktualność i dowody sprawdzisz przy każdej ofercie.':'Ranking czeka na dane. Automatyczne pobieranie ofert nie jest jeszcze aktywne — eBay wymaga kluczy API, a pozostałe źródła obsługują import ręczny. Możesz już importować, filtrować i porównywać własne oferty.';
   if(!local && agentScans.length && active.length) $('notice').textContent=`Ostatni przegląd agentowy: ${date([agentScans[0].agent.checkedAt,...comparisons.comparisons.map(c=>c.reviewedAt)].sort((a,b)=>Date.parse(b)-Date.parse(a))[0])}. W bazie ${active.length} aktualnych propozycji z obejrzanym podpisem. Widoczny podpis nie oznacza potwierdzonej autentyczności.`;
   $('boards').innerHTML=favorites.flatMap(player=>boardCategories.map(([category,label])=>{
-    const num=shirtNumbers[player];
+    const num=shirtNumbers[player],id=`${player}-${category}`;
     const offers=ranked(data,{...f,player,category}),hasAny=data.offers.some(o=>o.player===player&&o.category===category);
     const query=`${PLAYERS[player]} ${category==='card'?'(Topps,Panini) autograph':'signed jersey'}`;
-    return `<section id="${player}-${category}" class="board" aria-label="${PLAYERS[player]} — ${label}"><header class="board-header">${num?`<span class="board-num">${num}</span>`:''}<div class="board-title"><h3>${PLAYERS[player]}</h3><p>${label}</p></div><span class="board-count">${offers.length} / 10</span></header>${offers.length?offerList(`${player}-${category}`,offers,offerHtml):`<div class="empty"><div class="empty-icon" aria-hidden="true">${category==='card'?'▤':'♜'}</div><strong>${hasAny?'Brak ofert spełniających filtry':'Czekamy na pierwszy egzemplarz.'}</strong><p>${hasAny?'Zmień filtry lub zaktualizuj dane. Pokazujemy świeże oferty zgodne z wybranymi filtrami. Zaznacz „Dostawa do Polski”, aby ograniczyć wyniki do ofert z potwierdzoną dostawą.':player==='nazario'?'Oferty R9 pojawią się po pierwszym skanie cen, dostawy i zdjęć podpisów.':'Tutaj pojawi się ranking prawdziwych ofert. Bez przykładowych cen i fikcyjnych ogłoszeń.'}</p><a href="https://www.ebay.pl/sch/i.html?_nkw=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">Szukaj ręcznie na eBay ↗</a></div>`}</section>`;
+    const expanded=expandedLists.has(id);
+    const headerToggle=offers.length>previewSize? `<button type="button" class="board-header-toggle" data-toggle-list="${id}" aria-controls="${id}-rows" aria-expanded="${expanded}" aria-label="${expanded?'Zwiń':'Rozwiń'} oferty: ${PLAYERS[player]}, ${label.toLowerCase()}">${chevron}</button>` : '';
+    return `<section id="${id}" class="board" aria-label="${PLAYERS[player]} — ${label}"><header class="board-header${headerToggle?' is-toggleable':''}">${num?`<span class="board-num">${num}</span>`:''}<div class="board-title"><h3>${PLAYERS[player]}</h3><p>${label}</p></div><span class="board-count">${offers.length} / 10</span>${headerToggle}</header>${offers.length?offerList(id,offers,offerHtml):`<div class="empty"><div class="empty-icon" aria-hidden="true">${category==='card'?'▤':'♜'}</div><strong>${hasAny?'Brak ofert spełniających filtry':'Czekamy na pierwszy egzemplarz.'}</strong><p>${hasAny?'Zmień filtry lub zaktualizuj dane. Pokazujemy świeże oferty zgodne z wybranymi filtrami. Zaznacz „Dostawa do Polski”, aby ograniczyć wyniki do ofert z potwierdzoną dostawą.':player==='nazario'?'Oferty R9 pojawią się po pierwszym skanie cen, dostawy i zdjęć podpisów.':'Tutaj pojawi się ranking prawdziwych ofert. Bez przykładowych cen i fikcyjnych ogłoszeń.'}</p><a href="https://www.ebay.pl/sch/i.html?_nkw=${encodeURIComponent(query)}" target="_blank" rel="noopener noreferrer">Szukaj ręcznie na eBay ↗</a></div>`}</section>`;
   })).join('');
   $('source-list').innerHTML=(data.sources??[]).map(s=>`<article class="source"><h3>${safeUrl(s.url)?`<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a>`:esc(s.name)}</h3><span class="source-status ${s.status==='ok'||s.agent?'ok':''}">${s.agent?'● Skan agentowy':s.status==='ok'?'● Sprawdzono':s.status==='agent_scheduled'?'◷ Zaplanowany skan agentowy':s.status==='error'?'● Błąd pobierania':s.status==='credentials_required'?'○ Wymaga kluczy API':'○ Import ręczny'}</span>${s.agent?`<p>${esc(s.agent.message)} Ostatnia kontrola: ${date(s.agent.checkedAt)}.</p>`:''}<p>${esc(s.message??'Nie podłączono automatycznej integracji.')}</p>${s.checkedAt?`<p>Próba API: ${date(s.checkedAt)}</p>`:''}${s.lastSuccessAt?`<p>Udany skan API: ${date(s.lastSuccessAt)}</p>`:''}</article>`).join('');
 }

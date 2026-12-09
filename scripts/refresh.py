@@ -88,6 +88,11 @@ def normalize_ebay(item, player, category, now):
         aliases=watchlist()['players'].get(player,{}).get('aliases',[])
         if not any(re.search(r'\b'+re.escape(alias.lower())+r'\b',identity) for alias in aliases):
             return None
+    if player == 'marcelo':
+        other_marcelo = re.search(r'\b(bordon|brozovic|salas|balboa|guedes|hannover)\b', identity)
+        vieira_context = re.search(r'\b(vieira|marcelo da silva|real madri[dt]|los blancos|fluminense|bra[sz]il(?:ien|ian)?)\b', identity)
+        if other_marcelo or not vieira_context:
+            return None
     if category == 'card' and not any(b in low for b in ['topps', 'panini']):
         return None
     if category == 'shirt':
