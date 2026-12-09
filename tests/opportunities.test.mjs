@@ -9,9 +9,9 @@ const peer=(id,price)=>({id:String(id),url:`https://www.ebay.de/itm/${id}`,price
 const row={offerId:o.id,comparisonKey:'2025-Panini-base-Figo-raw',matchDescription:'Identical base card and autograph, three other sellers.',reviewedAt:stamp,basis:'asking',independentSellers:true,comparables:[peer(100000000002,90),peer(100000000003,100),peer(100000000004,110)]};
 const d=changes=>({offers:[{...o,...changes}],rates:{values:{EUR:4,PLN:1}}});
 const c=changes=>validateComparisons({schemaVersion:1,comparisons:[{...row,...changes}]});
-test('28 monitored players retain exactly four favorites',()=>{
+test('29 monitored players retain exactly five favorites',()=>{
  const watch=JSON.parse(readFileSync(new URL('../site/data/watchlist.json',import.meta.url)));
- assert.equal(watch.monitoredPlayers.length,28);assert.equal(new Set(watch.monitoredPlayers).size,28);
+ assert.equal(watch.monitoredPlayers.length,29);assert.equal(new Set(watch.monitoredPlayers).size,29);
  assert.deepEqual(watch.favoritePlayers,FAVORITE_PLAYERS);
  assert.deepEqual(Object.fromEntries(Object.entries(watch.players).map(([id,p])=>[id,p.name])),PLAYERS);
  for(const [key,value] of Object.entries(OPPORTUNITY_RULES))assert.equal(watch.opportunityRules[key],value);
