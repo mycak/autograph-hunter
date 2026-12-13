@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:14:21.048987+00:00",
+  "updatedAt": "2026-12-13T06:27:18Z",
   "rates": {
     "date": "2026-12-11",
     "values": {
@@ -19285,9 +19285,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 2282 kandydatów dla 29 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-12T06:28:24Z",
-      "lastSuccessAt": "2026-12-12T06:28:24Z",
+      "message": "Browse API: 2314 kandydatów dla 29 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-13T06:27:18Z",
+      "lastSuccessAt": "2026-12-13T06:27:18Z",
       "agent": {
         "checkedAt": "2026-12-12T07:07:01.185488+00:00",
         "offers": 103,
@@ -19570,19 +19570,10 @@
     "marcelo"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-12T06:28:24Z",
+    "checkedAt": "2026-12-13T06:27:18Z",
     "playersSearched": 29,
-    "candidates": 2282,
+    "candidates": 2314,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-12T07:14:21.048987+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "modric",
-      "salah",
-      "neymar"
-    ],
-    "message": "2282 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
