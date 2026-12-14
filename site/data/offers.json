@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T12:11:40.274963+00:00",
+  "updatedAt": "2026-12-14T06:40:17Z",
   "rates": {
     "date": "2026-12-11",
     "values": {
@@ -20175,9 +20175,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 2314 kandydatów dla 29 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-13T06:27:18Z",
-      "lastSuccessAt": "2026-12-13T06:27:18Z",
+      "message": "Browse API: 2348 kandydatów dla 29 piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-14T06:40:17Z",
+      "lastSuccessAt": "2026-12-14T06:40:17Z",
       "agent": {
         "checkedAt": "2026-12-13T12:09:34.243354+00:00",
         "offers": 90,
@@ -20460,19 +20460,10 @@
     "marcelo"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-13T06:27:18Z",
+    "checkedAt": "2026-12-14T06:40:17Z",
     "playersSearched": 29,
-    "candidates": 2314,
+    "candidates": 2348,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-13T12:11:40.274963+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "modric",
-      "iniesta",
-      "beckham"
-    ],
-    "message": "2314 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
