@@ -19,7 +19,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(len(config['monitoredPlayers']),29)
         self.assertEqual(config['favoritePlayers'],['zidane','ronaldo','nazario','ronaldinho','marcelo'])
         self.assertEqual(m.collect_ebay('id','secret',NOW,fetch,player_ids=config['monitoredPlayers']),[])
-        self.assertEqual(len(calls),59)
+        self.assertEqual(len(calls),1 + 3 * len(config["monitoredPlayers"]) + 2)
         self.assertTrue(any('David+Beckham' in url for url in calls))
     def test_new_player_identity_cannot_be_assigned_from_query_alone(self):
         for player,title in [('messi','Topps Lionel Messi autograph'),('ronaldinho','Panini Ronaldinho autograph'),('kaka','Panini Kaká auto'),('roberto-carlos','Topps Roberto Carlos autograph')]:
@@ -32,6 +32,23 @@ class PipelineTests(unittest.TestCase):
             self.assertIsNotNone(m.normalize_ebay({**self.item(),'title':title},'marcelo','card',NOW))
         for title in ['Topps Marcelo Bordon autograph', 'Panini Marcelo Brozović Brazil autograph', 'Panini Marcelo autograph']:
             self.assertIsNone(m.normalize_ebay({**self.item(),'title':title},'marcelo','card',NOW))
+    def test_select_jersey_autographs_us_card_without_surname(self):
+        title='2015-16 Panini Select - Jersey Autographs Marcelo #JA-M /180 (AU, MEM, RC)'
+        item={**self.item(),'title':title}
+        def fetch(url,headers=None,body=None):
+            if 'oauth2' in url:
+                return {'access_token':'test'}
+            if headers['X-EBAY-C-MARKETPLACE-ID']=='EBAY_US' and 'Marcelo+Panini+Select+JA-M' in url:
+                self.assertIn('deliveryCountry%3APL',url)
+                return {'itemSummaries':[item]}
+            return {}
+        found=m.collect_ebay('id','secret',NOW,fetch,player_ids=['marcelo'])
+        self.assertEqual([(o['player'],o['category'],o['active']) for o in found],[('marcelo','card',False)])
+        self.assertTrue(found[0]['signatureReviewRequired'])
+        for suffix in [' Mayer',' Saracchi',' reprint',' unsigned']:
+            self.assertIsNone(m.normalize_ebay({**item,'title':title+suffix},'marcelo','card',NOW))
+        self.assertIsNone(m.normalize_ebay({**item,'title':title+' Brazil'},'marcelo','shirt',NOW))
+
     def test_reviewed_unsigned_patch_cannot_return_from_api_or_merge(self):
         item=self.item()
         item.update(itemWebUrl='https://www.ebay.com/itm/800895835045',title='Zinedine Zidane /10 Patch Juventus UEFA Topps 2025-26 Museum Collection Auto')
@@ -107,7 +124,7 @@ class PipelineTests(unittest.TestCase):
             return {'itemSummaries':[self.item()]}
         found=m.collect_ebay('id','secret',NOW,fetch)
         self.assertEqual(len(found),1)
-        self.assertEqual(len(calls),1 + 4 * len(m.watchlist()['favoritePlayers']))
+        self.assertEqual(len(calls),1 + 2 * (3 * len(m.watchlist()['favoritePlayers']) + 2))
         self.assertTrue(any('Nazario' in u and 'Ronaldo' in u for u in calls))
         self.assertTrue(all('deliveryCountry' in u for u in calls[1:]))
 

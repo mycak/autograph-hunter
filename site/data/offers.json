@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:14:19.199859+00:00",
+  "updatedAt": "2026-12-16T10:54:17Z",
   "rates": {
     "date": "2026-12-15",
     "values": {
@@ -22395,6 +22395,42 @@
           "price": 699
         }
       ]
+    },
+    {
+      "id": "ebay:v1|257795802861|0",
+      "source": "eBay",
+      "player": "marcelo",
+      "category": "card",
+      "title": "2015-16 Panini Select - Jersey Autographs Marcelo #JA-M /180 (AU, MEM, RC)",
+      "url": "https://www.ebay.pl/itm/257795802861",
+      "image": "https://i.ebayimg.com/images/g/MGMAAeSwmRFqzU0M/s-l1600.jpg",
+      "price": 125,
+      "currency": "USD",
+      "shipping": 25.88,
+      "fees": 5.38,
+      "sellerCountry": "US",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "verifiedAt": null,
+      "evidenceNote": "Niebieski podpis na srebrnej naklejce u dołu karty, pod napisem MARCELO. Po prawej żółty fragment koszulki reprezentacji Brazylii. API eBay podaje 125 USD, wysyłkę do Polski 25,88 USD i opłaty importowe 5,38 USD. Cena widoczna na eBay.pl może uwzględniać VAT. Autentyczność podpisu niepotwierdzona.",
+      "firstSeen": "2026-12-16T10:52:47.940998+00:00",
+      "lastSeen": "2026-12-16T10:52:47.940998+00:00",
+      "active": true,
+      "history": [
+        {
+          "at": "2026-12-16T10:52:47.940998+00:00",
+          "price": 125
+        }
+      ],
+      "checkedBy": "production-api-and-photo-review",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/MGMAAeSwmRFqzU0M/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis na srebrnej naklejce u dołu karty, pod napisem MARCELO. Po prawej żółty fragment koszulki reprezentacji Brazylii."
+      }
     }
   ],
   "sources": [

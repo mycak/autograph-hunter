@@ -74,7 +74,7 @@ def normalize_ebay(item, player, category, now):
     # Search results can contain unrelated items, facsimiles, and blank cards.
     if re.search(r'\b(facsimile|reprint|unsigned|non auto|no auto|preprint|pre-print|printed signature|digital card|autopen|machine signed|signature style|ohne autogramm)\b', low):
         return None
-    if not re.search(r'\b(auto(?:graph(?:ed)?)?|autogramm|handsigniert|signiert|signed|signature[s]?)\b', low):
+    if not re.search(r'\b(auto(?:graph(?:s|ed)?)?|autogramm|handsigniert|signiert|signed|signature[s]?)\b', low):
         return None
     if player == 'zidane' and 'zidane' not in low:
         return None
@@ -89,13 +89,18 @@ def normalize_ebay(item, player, category, now):
         if not any(re.search(r'\b'+re.escape(alias.lower())+r'\b',identity) for alias in aliases):
             return None
     if player == 'marcelo':
-        other_marcelo = re.search(r'\b(bordon|brozovic|salas|balboa|guedes|hannover)\b', identity)
+        other_marcelo = re.search(r'\b(bordon|brozovic|salas|balboa|guedes|hannover|mayer|saracchi)\b', identity)
         vieira_context = re.search(r'\b(vieira|marcelo da silva|real madri[dt]|los blancos|fluminense|bra[sz]il(?:ien|ian)?)\b', identity)
-        if other_marcelo or not vieira_context:
+        # Select Jersey Autographs identifies Marcelo by card number without his surname.
+        select_card = (category == 'card' and 'panini' in identity
+                       and re.search(r'\bselect\b', identity) and re.search(r'\bja[- ]m\b', identity))
+        if other_marcelo or not (vieira_context or select_card):
             return None
     if category == 'card' and not any(b in low for b in ['topps', 'panini']):
         return None
     if category == 'shirt':
+        if re.search(r'\b(topps|panini)\b', low) and re.search(r'\b(card|select|patch|relic|jersey autographs?)\b', low):
+            return None
         if not any(b in low for b in ['shirt', 'jersey', 'trikot']) or re.search(r'\b(poster|print|photo|foto|druck|plakat)\b',low):
             return None
     if 'FIXED_PRICE' not in item.get('buyingOptions', []):
@@ -121,21 +126,30 @@ def normalize_ebay(item, player, category, now):
                 firstSeen=now,lastSeen=now,active=False,signatureReviewRequired=True,
                 endAt=item.get('itemEndDate'),history=[])
 
+def ebay_searches(name, player):
+    for market in ('EBAY_DE', 'EBAY_US'):
+        yield market, 'card', name+' (Topps,Panini) (autograph,autographs,auto,signed,signature,autogramm)'
+        if player == 'marcelo':
+            # Avoid losing this set behind cheaper cards of unrelated players.
+            yield market, 'card', name+' Panini Select JA-M'
+    yield 'EBAY_DE', 'shirt', name+' (signed,autograph,autogramm,signiert) (shirt,jersey,trikot)'
+
 def collect_ebay(client, secret, now, fetch=request_json, player_ids=None):
     credentials=base64.b64encode((client+':'+secret).encode()).decode()
     token=fetch('https://api.ebay.com/identity/v1/oauth2/token',
                 {'Authorization':'Basic '+credentials,'Content-Type':'application/x-www-form-urlencoded'},
                 urlencode({'grant_type':'client_credentials','scope':'https://api.ebay.com/oauth/api_scope'}).encode())['access_token']
-    headers={'Authorization':'Bearer '+token, 'X-EBAY-C-MARKETPLACE-ID':'EBAY_DE',
+    headers={'Authorization':'Bearer '+token,
              'X-EBAY-C-ENDUSERCTX':'contextualLocation=country%3DPL'}
     found={}
     favorites=watchlist()
     for player in player_ids if player_ids is not None else favorites['favoritePlayers']:
         name=favorites['players'][player]['query']
-        for category, terms in [('card','(Topps,Panini) (autograph,auto,signed,signature,autogramm)'),('shirt','(signed,autograph,autogramm,signiert) (shirt,jersey,trikot)')]:
+        for market, category, query in ebay_searches(name, player):
+            headers={**headers, 'X-EBAY-C-MARKETPLACE-ID':market}
             maximum=1000 if player in favorites['favoritePlayers'] else favorites.get('discoveryMaxResultsPerCategory',200)
             for offset in range(0,maximum,200):
-                params={'q':name+' '+terms,'filter':'buyingOptions:{FIXED_PRICE},deliveryCountry:PL',
+                params={'q':query,'filter':'buyingOptions:{FIXED_PRICE},deliveryCountry:PL',
                         'sort':'price','limit':200,'offset':offset}
                 payload=fetch('https://api.ebay.com/buy/browse/v1/item_summary/search?'+urlencode(params),headers)
                 # Never report an API-level failure as an empty successful result.
@@ -208,7 +222,7 @@ def run(path=DATA, import_path=None, fetch=request_json, candidates_path=None):
                 target.write_text(json.dumps({'schemaVersion':1,'collectedAt':now,
                     'favoritePlayers':data['favoritePlayers'],'monitoredPlayers':monitored,'offers':offers},ensure_ascii=False,indent=2)+'\n')
             data['opportunityDiscovery']={'checkedAt':now,'playersSearched':len(monitored),'candidates':len(offers),'source':'eBay','status':'awaiting_comparison_review'}
-            source.update(status='ok',message=f'Browse API: {len(offers)} kandydatów dla {len(monitored)} piłkarzy. Ulubieni: maks. 1000 wyników na kategorię; pozostali: maks. 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.',lastSuccessAt=now)
+            source.update(status='ok',message=f'Browse API: {len(offers)} kandydatów dla {len(monitored)} piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.',lastSuccessAt=now)
         except Exception:
             # No exception body or request headers: they may contain credentials.
             source.update(status='error',message='Pobranie eBay nie powiodło się. Zachowano wcześniejsze dane; sprawdź klucze i dostęp produkcyjny Browse API.')
