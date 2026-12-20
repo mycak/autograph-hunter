@@ -68,14 +68,14 @@
   },
   "latestDailyScan": {
     "method": "production-api-plus-parallel-agents",
-    "completedAt": "2026-12-19T07:01:06.233974+00:00",
+    "completedAt": "2026-12-20T07:59:21.427463+00:00",
     "status": "partial",
     "scope": "partial",
     "sourceAttempts": 9,
     "sourcesChecked": 3,
-    "acceptedNewOffers": 2,
-    "activeReviewed": 55,
-    "newAlertCandidates": 0,
+    "acceptedNewOffers": 6,
+    "activeReviewed": 115,
+    "newAlertCandidates": 2,
     "favoritePlayers": [
       "zidane",
       "ronaldo",
@@ -87,19 +87,19 @@
       {
         "source": "eBay",
         "status": "agent_checked",
-        "checkedAt": "2026-12-19T07:01:05.524240+00:00",
+        "checkedAt": "2026-12-20T07:58:46.975270+00:00",
         "scope": "partial",
-        "message": "Szczegóły eBay: 120 prób. Sprawdzono dostępność, koszty i zdjęcia 43 aktywnych ofert. W radarze obejrzano karty Rooneya i Pirlo oraz koszulki Beckhama. Serie, warianty i sezony były różne, a pozycja bazowa Ibrahimovicia nadal zakończona. Brak trzech zgodnych porównań z dostawą do Polski.",
-        "detailAttempts": 120,
-        "mainImagesViewed": 118,
-        "additionalImagesViewed": 45,
-        "activeAccepted": 43,
-        "newOffers": 2
+        "message": "Szczegóły eBay: 131 prób. Sprawdzono dostępność, koszty i zdjęcia 102 aktywnych ofert. W radarze zdjęcia porównanych koszulek Iniesty dotyczyły różnych sezonów lub zbliżonych egzemplarzy jednego sprzedawcy. Wyniki Gerrarda nie pasowały do piłkarza. Brak zgodnego kompletu dla Messiego i zakończonej oferty Ibrahimovicia.",
+        "detailAttempts": 131,
+        "mainImagesViewed": 127,
+        "additionalImagesViewed": 44,
+        "activeAccepted": 102,
+        "newOffers": 5
       },
       {
         "source": "COMC",
         "status": "error",
-        "checkedAt": "2026-12-19T07:00:24.687435+00:00",
+        "checkedAt": "2026-12-20T07:59:15.291067+00:00",
         "scope": "partial",
         "message": "Brak aktualnego potwierdzenia COMC. Dokładna strona CL-ZZ zwraca HTTP 403, narzędzie web nie mogło jej odczytać, a Chrome nie był podłączony.",
         "activeAccepted": 0,
@@ -110,9 +110,9 @@
       {
         "source": "Catawiki",
         "status": "error",
-        "checkedAt": "2026-12-19T06:59:52.424Z",
+        "checkedAt": "2026-12-20T07:57:35.566Z",
         "scope": "partial",
-        "message": "Bezpośrednie odczyty zakończyły się błędem DNS w środowisku roboczym; nie udostępniono przeglądarki. Termin koszulki Portugalii Cristiano z ostatniego potwierdzonego odczytu minął 18.12 o 21:31 CET. Kopia szczegółów sprzed pięciu dni pokazuje nieaktualną stawkę i nie podaje wyniku. Nie zweryfikowano aktualnej stawki zapisanej aukcji Manchesteru z zakończeniem 20.12. Publiczny wynik 450 EUR dotyczy innego, już zapisanego jako sprzedany egzemplarza Manchesteru. Brak nowej potwierdzonej oferty.",
+        "message": "Bezpośrednie odczyty zakończyły się błędem DNS w środowisku roboczym i nie udostępniono przeglądarki. Nie potwierdzono wyniku zakończonej 18.12 o 21:31 CET aukcji koszulki Portugalii ani aktualnej stawki zapisanej aukcji Manchesteru United z terminem 20.12 o 20:36 CET. Ograniczony przegląd indeksu wskazał inne archiwalne loty i nie dał nowej potwierdzonej oferty.",
         "detailAttempts": 2,
         "mainImagesViewed": 0,
         "activeAccepted": 0,
@@ -121,10 +121,10 @@
       {
         "source": "Allegro Lokalnie",
         "status": "error",
-        "checkedAt": "2026-12-19T06:59:46+00:00",
+        "checkedAt": "2026-12-20T07:57:50+00:00",
         "scope": "partial",
-        "message": "Zapisana koszulka Cristiano była nieaktywna w skanie 18 grudnia. Nie potwierdzono ponownie jej statusu. Indeks wskazał starszą kartę Cristiano za 450 zł. Jej szczegóły pozostają niedostępne, więc brak potwierdzonej oferty do alertu. Brak podłączonej przeglądarki. Próba połączenia z wyszukiwaniem Marcelo z tego środowiska nie uzyskała adresu DNS. Przeszukano publiczny indeks dla pięciu piłkarzy. Bezpośrednie otwarcie dwóch ofert w narzędziu wyszukiwania nie powiodło się.",
-        "detailAttempts": 2,
+        "message": "Tekstowa kopia starej karty Cristiano 9455d9ed pokazuje 400 zł i 10,95 zł dostawy, lecz wcześniejsza kontrola bezpośrednio w przeglądarce potwierdziła zakończenie tego samego identyfikatora. Dzisiejszy odczyt nie potwierdził aktywnego przycisku ani wznowienia. Brak podłączonej przeglądarki. Bezpośrednie połączenie nie uzyskało adresu DNS. Przeszukano publiczny indeks dla pięciu piłkarzy. Dokładne strony koszulki Cristiano i karty Marcelo były niedostępne.",
+        "detailAttempts": 3,
         "activeAccepted": 0,
         "actualSignaturePhotosViewed": 0,
         "newAccepted": 0
@@ -132,9 +132,9 @@
       {
         "source": "All Star Signings",
         "status": "error",
-        "checkedAt": "2026-12-19T06:59:52.424Z",
+        "checkedAt": "2026-12-20T07:57:35.566Z",
         "scope": "partial",
-        "message": "Bezpośredni odczyt produktów i katalogu zakończył się błędem DNS w środowisku roboczym. W publicznym indeksie kategoria sprzed dwóch dni nadal wymienia koszulkę Zidane’a Juventus od 489,99 GBP, a starsza kopia strony produktu podaje 689,99 GBP. Nie potwierdzono aktualnej ceny, wariantu i dostępności. Pozostałe źródła publiczne nie dały nowej potwierdzonej oferty.",
+        "message": "Bezpośredni odczyt produktów i katalogu zakończył się błędem DNS w środowisku roboczym. Dzisiejszy publiczny indeks katalogu pokazuje koszulkę Zidane’a Juventus od 489,99 GBP, a starsza kopia strony produktu podaje 689,99 GBP. Nie potwierdzono aktualnej ceny, wariantu i dostępności w szczegółach produktu. Ograniczony przegląd fraz dla pięciu obserwowanych nie dał nowej potwierdzonej oferty.",
         "detailAttempts": 7,
         "mainImagesViewed": 0,
         "activeAccepted": 0,
@@ -143,9 +143,9 @@
       {
         "source": "Icons.com",
         "status": "error",
-        "checkedAt": "2026-12-19T06:59:52.424Z",
+        "checkedAt": "2026-12-20T07:57:35.566Z",
         "scope": "partial",
-        "message": "Bezpośrednie odczyty zakończyły się błędem DNS w środowisku roboczym; nie udostępniono przeglądarki. Bieżący publiczny indeks katalogu UK pokazuje koszulkę Zidane’a Classic za 965 GBP z poprzednią ceną 1374,99 GBP. Konkretna strona produktu nie potwierdziła dzisiejszego stanu. Katalog USA ma odrębną cenę i zasady dostawy. Brak zweryfikowanych rekordów do aktualizacji.",
+        "message": "Bezpośrednie odczyty zakończyły się błędem DNS w środowisku roboczym i nie udostępniono przeglądarki. Dzisiejszy publiczny indeks katalogu UK pokazuje koszulkę Zidane’a Classic za 965 GBP z poprzednią ceną 1374,99 GBP. Konkretna strona produktu nie potwierdziła dzisiejszego stanu. Brak zweryfikowanych rekordów do aktualizacji.",
         "detailAttempts": 8,
         "mainImagesViewed": 0,
         "activeAccepted": 0,
@@ -154,9 +154,9 @@
       {
         "source": "OLX",
         "status": "agent_checked",
-        "checkedAt": "2026-12-19T07:00:24.687435+00:00",
+        "checkedAt": "2026-12-20T07:59:15.291067+00:00",
         "scope": "partial",
-        "message": "Trzy aktywne koszulki. Ronaldinho FC Barcelona 1119244556 zwraca HTTP 410.",
+        "message": "Trzy aktywne koszulki bez zmian. Ronaldinho FC Barcelona 1119244556 nadal zwraca HTTP 410.",
         "activeAccepted": 3,
         "detailPagesChecked": 9,
         "actualImagesViewed": 4,
@@ -165,33 +165,33 @@
       {
         "source": "Vinted",
         "status": "agent_checked",
-        "checkedAt": "2026-12-19T07:00:24.687435+00:00",
+        "checkedAt": "2026-12-20T07:59:15.291067+00:00",
         "scope": "partial",
-        "message": "Panini Select Marcelo /99 spadła z 900 do 850 PLN. Zidane Topps Palatial /25 oznaczona Sprzedane.",
-        "activeAccepted": 9,
-        "detailPagesChecked": 14,
-        "actualImagesViewed": 10,
-        "newAccepted": 0
+        "message": "Nowa karta Zidane i Bellingham Topps Inception Dual Auto 1/5 za 15 000 PLN. Karty Marcelo bez zmian.",
+        "activeAccepted": 10,
+        "detailPagesChecked": 16,
+        "actualImagesViewed": 12,
+        "newAccepted": 1
       },
       {
         "source": "Allegro",
         "status": "error",
-        "checkedAt": "2026-12-19T06:59:46+00:00",
+        "checkedAt": "2026-12-20T07:57:50+00:00",
         "scope": "partial",
-        "message": "Brak potwierdzonego aktualnego stanu ofert i końcowej stawki aukcji Ronaldinho 19203369815. Zindeksowane wznowienie nie potwierdza dostępności ani ceny bez dostępu do oferty. Brak podłączonej przeglądarki. Publiczny indeks z zapytaniami Topps, Panini i charytatywnymi dla pięciu piłkarzy. Cztery unikalne strony szczegółów niedostępne w narzędziu wyszukiwania.",
-        "detailAttempts": 4,
+        "message": "Nie potwierdzono bieżącej stawki Cristiano 19188324582, wyniku zamknięcia Ronaldinho 19203369815 ani bieżącej dostępności koszulki Ronaldinho 19225961283. Brak podłączonej przeglądarki. Publiczny indeks z zapytaniami Topps, Panini i charytatywnymi dla pięciu piłkarzy pokazał starsze listy i repliki. Trzy dokładne strony były niedostępne.",
+        "detailAttempts": 3,
         "activeAccepted": 0,
         "actualSignaturePhotosViewed": 0,
         "newAccepted": 0
       }
     ],
     "ebayApi": {
-      "collectedAt": "2026-12-19T06:19:59Z",
-      "candidates": 5768,
+      "collectedAt": "2026-12-20T06:21:11Z",
+      "candidates": 5787,
       "players": 29
     },
     "verifiedPriceDeviations": 0,
-    "note": "Skan częściowy. Uwzględniono także zwalidowany ponowny skan z 18 grudnia z zachowaniem dat kontroli. Tropów eBay API nie liczono jako sprawdzonych ofert. Szczegółowy zakres i blokady są w statusach źródeł."
+    "note": "Skan częściowy. Tropów eBay API nie liczono jako sprawdzonych ofert. Szczegółowy zakres i blokady są w statusach źródeł."
   },
   "latestNazarioScan": {
     "method": "browser-agent",
