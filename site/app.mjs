@@ -1,4 +1,4 @@
-import {validate,ranked,PLAYERS,AUTH,amount,isNew,isFresh,drop,safeUrl,isUnderBudget,FAVORITE_PLAYERS} from './core.mjs?v=20261221-limit';
+import {DISPLAY_MAX_PLN,validate,ranked,PLAYERS,AUTH,amount,isNew,isFresh,drop,safeUrl,isUnderBudget,FAVORITE_PLAYERS} from './core.mjs?v=20261221-public-budget';
 import {opportunities,validateComparisons} from './opportunities.mjs?v=20261121-opportunities';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -18,7 +18,6 @@ try {
   }
 } catch { /* Use the default preview when preferences are unavailable. */ }
 
-const DISPLAY_MAX_PLN=1500;
 
 const chevron = '<span class="list-chevron" aria-hidden="true"></span>';
 

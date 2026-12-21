@@ -30,6 +30,7 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/validate.mjs
+      - run: node scripts/filter-pages-offers.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -51,11 +52,13 @@ jobs:
           name = os.environ['PAGES_ARTIFACT_NAME']
           url = (os.environ['GH_API_URL'] + '/repos/' + os.environ['GH_REPOSITORY']
                  + '/actions/runs/' + os.environ['GH_RUN_ID'] + '/artifacts?' + urlencode({'name': name}))
-          headers = {'Authorization': 'Bearer ' + os.environ['GH_ACTIONS_TOKEN'],
-                     'Accept': 'application/vnd.github+json', 'Cache-Control': 'no-cache'}
+          request = Request(url, headers={
+              'Accept': 'application/vnd.github+json', 'Cache-Control': 'no-cache',
+          })
+          request.add_header('Authorization', 'Bearer ' + os.environ['GH_ACTIONS_TOKEN'])
           for attempt in range(10):
               try:
-                  with urlopen(Request(url, headers=headers), timeout=10) as response:
+                  with urlopen(request, timeout=10) as response:
                       artifacts = json.load(response).get('artifacts', [])
                   if any(a.get('name') == name and not a.get('expired') for a in artifacts):
                       # deploy-pages uses a different artifact index from REST.
