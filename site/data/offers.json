@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:16:05.547848+00:00",
+  "updatedAt": "2026-12-26T06:21:34Z",
   "rates": {
     "date": "2026-12-23",
     "values": {
@@ -27091,9 +27091,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 5867 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-25T06:22:58Z",
-      "lastSuccessAt": "2026-12-25T06:22:58Z",
+      "message": "Browse API: 5861 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-26T06:21:34Z",
+      "lastSuccessAt": "2026-12-26T06:21:34Z",
       "agent": {
         "checkedAt": "2026-12-25T14:12:47.976319+00:00",
         "offers": 40,
@@ -27376,19 +27376,10 @@
     "marcelo"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-25T06:22:58Z",
+    "checkedAt": "2026-12-26T06:21:34Z",
     "playersSearched": 29,
-    "candidates": 5867,
+    "candidates": 5861,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-25T14:16:05.547848+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "messi",
-      "bellingham",
-      "rooney"
-    ],
-    "message": "5867 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
