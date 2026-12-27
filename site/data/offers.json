@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T09:06:07.300202+00:00",
+  "updatedAt": "2026-12-27T06:20:53Z",
   "rates": {
     "date": "2026-12-23",
     "values": {
@@ -27340,9 +27340,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 5861 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-26T06:21:34Z",
-      "lastSuccessAt": "2026-12-26T06:21:34Z",
+      "message": "Browse API: 5864 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-27T06:20:53Z",
+      "lastSuccessAt": "2026-12-27T06:20:53Z",
       "agent": {
         "checkedAt": "2026-12-26T09:05:52.064817+00:00",
         "offers": 38,
@@ -27625,19 +27625,10 @@
     "marcelo"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-26T06:21:34Z",
+    "checkedAt": "2026-12-27T06:20:53Z",
     "playersSearched": 29,
-    "candidates": 5861,
+    "candidates": 5864,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-26T09:06:07.300202+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "salah",
-      "lewandowski",
-      "gerrard"
-    ],
-    "message": "5861 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
