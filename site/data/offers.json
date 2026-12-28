@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T10:14:24.016398+00:00",
+  "updatedAt": "2026-12-28T06:31:19Z",
   "rates": {
     "date": "2026-12-23",
     "values": {
@@ -27625,9 +27625,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 5864 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2026-12-27T06:20:53Z",
-      "lastSuccessAt": "2026-12-27T06:20:53Z",
+      "message": "Browse API: 5875 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2026-12-28T06:31:19Z",
+      "lastSuccessAt": "2026-12-28T06:31:19Z",
       "agent": {
         "checkedAt": "2026-12-27T07:56:06.967746+00:00",
         "offers": 38,
@@ -27910,19 +27910,10 @@
     "marcelo"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2026-12-27T06:20:53Z",
+    "checkedAt": "2026-12-28T06:31:19Z",
     "playersSearched": 29,
-    "candidates": 5864,
+    "candidates": 5875,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2026-12-27T10:14:24.016398+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "buffon",
-      "iniesta",
-      "henry"
-    ],
-    "message": "5864 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
