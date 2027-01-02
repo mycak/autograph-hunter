@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:20:29Z",
+  "updatedAt": "2027-01-02T09:06:30.350625+00:00",
   "rates": {
     "date": "2026-12-31",
     "values": {
@@ -1241,7 +1241,7 @@
       "verifiedAt": null,
       "evidenceUrl": "https://allegro.pl/produkt/ronaldinho-fc-barcelona-koszulka-z-autografem-w-ramie-od-1zl-zag-392eb718-8e98-4b00-96ee-66b569f1cbd0?offerId=19203708868",
       "firstSeen": "2026-12-15T08:05:14+00:00",
-      "lastSeen": "2027-01-01T09:53:47+00:00",
+      "lastSeen": "2027-01-02T09:06:24+00:00",
       "history": [
         {
           "at": "2026-12-15T08:05:14+00:00",
@@ -1277,6 +1277,10 @@
         },
         {
           "at": "2027-01-01T09:53:47+00:00",
+          "price": 2425
+        },
+        {
+          "at": "2027-01-02T09:06:24+00:00",
           "price": 2425
         }
       ],
@@ -1359,7 +1363,7 @@
       "verifiedAt": null,
       "evidenceUrl": "https://allegro.pl/produkt/ronaldinho-psg-koszulka-z-autografem-w-ramie-od-1zl-zag-820d099c-050d-4686-bd48-48fbe5a2c155?offerId=19213281160",
       "firstSeen": "2026-12-12T07:13:49+00:00",
-      "lastSeen": "2027-01-01T09:53:47+00:00",
+      "lastSeen": "2027-01-02T09:06:24+00:00",
       "history": [
         {
           "at": "2026-12-12T07:13:49+00:00",
@@ -1403,6 +1407,10 @@
         },
         {
           "at": "2027-01-01T09:53:47+00:00",
+          "price": 2025
+        },
+        {
+          "at": "2027-01-02T09:06:24+00:00",
           "price": 2025
         }
       ],
@@ -2577,10 +2585,10 @@
       "title": "Cristiano Ronaldo — koszulka domowa Manchesteru United 2022/23 (aukcja)",
       "url": "https://www.catawiki.com/en/l/108157182-manchester-united-premier-league-cristiano-ronaldo-2023-football-jersey",
       "image": "https://assets.catawiki.com/image/cw_ldp_l/plain/assets/catawiki/assets/2026/10/30/5/c/9/5c9ad361-e86e-4ff0-8eb1-16aeb8b009ef.jpg@webp",
-      "price": 162,
+      "price": 602,
       "currency": "EUR",
       "shipping": null,
-      "fees": 17.58,
+      "fees": 57.18,
       "sellerCountry": "GB",
       "shipsToPL": null,
       "saleType": "auction",
@@ -2590,11 +2598,15 @@
       "verifiedAt": null,
       "evidenceUrl": "https://www.catawiki.com/en/l/108157182-manchester-united-premier-league-cristiano-ronaldo-2023-football-jersey",
       "firstSeen": "2027-01-01T09:53:47.242Z",
-      "lastSeen": "2027-01-01T09:53:47.242Z",
+      "lastSeen": "2027-01-02T09:06:27.933Z",
       "history": [
         {
           "at": "2027-01-01T09:53:47.242Z",
           "price": 162
+        },
+        {
+          "at": "2027-01-02T09:06:27.933Z",
+          "price": 602
         }
       ],
       "checkedBy": "browser-agent",
@@ -2604,7 +2616,7 @@
         "imageType": "listing",
         "note": "Ciemny odręczny podpis na piersi pomiędzy logo Adidas i herbem, nad napisem TeamViewer."
       },
-      "evidenceNote": "Bieżąca stawka 162 EUR, brak ceny minimalnej. Zmienna prowizja 9% + 3 EUR wynosi 17,58 EUR przy obecnej stawce. Strona deklaruje darmową wysyłkę bez wskazania konkretnej trasy do Polski. Konto sprzedawcy z Wielkiej Brytanii, koszty importu nieustalone. Sprzedawca deklaruje certyfikat Manchester United i dobry stan.",
+      "evidenceNote": "Bieżąca stawka 602 EUR, brak ceny minimalnej. Zmienna prowizja 9% + 3 EUR wynosi 57,18 EUR przy obecnej stawce. Strona deklaruje darmową wysyłkę bez wskazania konkretnej trasy do Polski. Konto sprzedawcy z Wielkiej Brytanii, koszty importu nieustalone. Sprzedawca deklaruje certyfikat Manchester United i dobry stan.",
       "endTimeEvidence": "Aktualny licznik 9d 9h 11m 38s odczytany wraz z czasem 1 stycznia 2027, 09:52:23 UTC; obliczony termin ma dokładność około sekundy."
     },
     {
@@ -3649,6 +3661,44 @@
       "endTimeEvidence": "Licznik na żywo 29 grudnia wraz z czasem UTC przeglądarki potwierdził dotychczas zapisany termin w granicach około 2 sekund."
     },
     {
+      "id": "catawiki:109370525",
+      "source": "Catawiki",
+      "player": "ronaldo",
+      "category": "shirt",
+      "title": "Cristiano Ronaldo — koszulka Manchesteru United 2021 nr 7 w ramie (aukcja)",
+      "url": "https://www.catawiki.com/en/l/109370525-manchester-united-english-football-league-cristiano-ronaldo-2021-football-jersey",
+      "image": "https://assets.catawiki.com/image/cw_ldp_l/plain/assets/catawiki/assets/2026/12/10/2/d/6/2d6c69be-d086-46df-a742-c6d3588cfcd2.jpg@webp",
+      "price": 60,
+      "currency": "EUR",
+      "shipping": 75,
+      "fees": 8.4,
+      "sellerCountry": null,
+      "shipsToPL": true,
+      "saleType": "auction",
+      "endAt": "2027-01-07T19:01:02Z",
+      "active": true,
+      "authenticity": "unverified",
+      "verifiedAt": null,
+      "evidenceUrl": "https://www.catawiki.com/en/l/109370525-manchester-united-english-football-league-cristiano-ronaldo-2021-football-jersey",
+      "firstSeen": "2027-01-02T09:06:27.933Z",
+      "lastSeen": "2027-01-02T09:06:27.933Z",
+      "history": [
+        {
+          "at": "2027-01-02T09:06:27.933Z",
+          "price": 60
+        }
+      ],
+      "checkedBy": "browser-agent",
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://assets.catawiki.com/image/cw_ldp_l/plain/assets/catawiki/assets/2026/12/10/2/d/6/2d6c69be-d086-46df-a742-c6d3588cfcd2.jpg@webp",
+        "imageType": "listing",
+        "note": "Ciemny odręczny podpis na ukośnej części białej cyfry 7 na plecach czerwonej koszulki w ramie."
+      },
+      "evidenceNote": "Bieżąca stawka 60 EUR, cena minimalna nieosiągnięta. Zmienna prowizja 9% + 3 EUR wynosi 8,40 EUR przy obecnej stawce. Wysyłka z Belgii do Polski 75 EUR. Deklarowany certyfikat Exclusive Memorabilia i limitowana numerowana edycja.",
+      "endTimeEvidence": "Aktualny licznik 5d 9h 55m 32s odczytany wraz z czasem 2 stycznia 2027, 09:05:29 UTC; obliczony termin ma dokładność około sekundy."
+    },
+    {
       "id": "catawiki:109476001",
       "source": "Catawiki",
       "player": "ronaldo",
@@ -3988,10 +4038,10 @@
       "saleType": "fixed",
       "authenticity": "unverified",
       "evidenceUrl": "https://www.comc.com/Cards/Soccer/2024-25/Panini_Select_FIFA_-_Select_Signatures/SS-ZZ/Zinedine_Zidane/29439214",
-      "evidenceNote": "Podpis niebieskim atramentem w centralnym jasnym panelu, pod portretem Zidane’a w stroju Francji i nad nazwiskiem. Ostatni dostępny egzemplarz COMC 332557022: 281,36 USD, do Polski od 7,49 USD + 0 USD obsługi, 67 dni pakowania, szacunek 27.04.2027, Delivered Duties Unpaid. Koszty importu nieustalone.",
+      "evidenceNote": "Podpis niebieskim atramentem w centralnym jasnym panelu, pod portretem Zidane’a w stroju Francji i nad nazwiskiem. Ostatni dostępny egzemplarz COMC 332557022: 281,36 USD, do Polski od 7,49 USD + 0 USD obsługi, 66 dni pakowania, szacunek 27.04.2027, Delivered Duties Unpaid. Koszty importu nieustalone.",
       "verifiedAt": null,
       "firstSeen": "2026-11-17T10:45:53.912522Z",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "history": [
         {
@@ -4092,6 +4142,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 281.36
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 281.36
         }
       ],
@@ -5082,7 +5136,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-21T07:32:09.593456+00:00",
-      "lastSeen": "2027-01-01T09:51:40.178077+00:00",
+      "lastSeen": "2027-01-02T08:54:17.188429+00:00",
       "evidenceNote": "Niebieski podpis na odblaskowym polu poniżej sylwetki R9 w białym stroju Realu. eBay podał koszt dostawy do Polski.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -5133,6 +5187,10 @@
         },
         {
           "at": "2027-01-01T09:51:40.178077+00:00",
+          "price": 699.99
+        },
+        {
+          "at": "2027-01-02T08:54:17.188429+00:00",
           "price": 699.99
         }
       ],
@@ -5685,7 +5743,7 @@
       "verifiedAt": null,
       "evidenceNote": "Niebieski podpis M12 w dolnym, jasnym polu pod sylwetką Marcelo w koszulce Realu. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "firstSeen": "2026-12-09T08:35:29.520043+00:00",
-      "lastSeen": "2027-01-01T09:51:42.491609+00:00",
+      "lastSeen": "2027-01-02T08:54:18.723657+00:00",
       "active": true,
       "history": [
         {
@@ -5782,6 +5840,10 @@
         },
         {
           "at": "2027-01-01T09:51:42.491609+00:00",
+          "price": 350.55
+        },
+        {
+          "at": "2027-01-02T08:54:18.723657+00:00",
           "price": 350.55
         }
       ],
@@ -7848,7 +7910,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-10T06:59:25.163842+00:00",
-      "lastSeen": "2027-01-01T09:51:42.349832+00:00",
+      "lastSeen": "2027-01-02T08:54:18.282777+00:00",
       "evidenceNote": "Jasny podpis przecina białe krawędzie cyfr 8 i 0 na plecach. eBay podał koszt dostawy do Polski.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -7919,6 +7981,10 @@
         },
         {
           "at": "2027-01-01T09:51:42.349832+00:00",
+          "price": 230.0
+        },
+        {
+          "at": "2027-01-02T08:54:18.282777+00:00",
           "price": 230.0
         }
       ],
@@ -9027,6 +9093,42 @@
       "endAt": "2026-12-19T16:23:05.000Z"
     },
     {
+      "id": "ebay:v1|237291373436|0",
+      "source": "eBay",
+      "player": "marcelo",
+      "category": "card",
+      "title": "Marcelo — Topps Los Blancos Real Madrid Autograph 43/50",
+      "url": "https://www.ebay.de/itm/237291373436",
+      "image": "https://i.ebayimg.com/images/g/r-0AAeSwzGxpl4GZ/s-l1600.jpg",
+      "price": 189.0,
+      "currency": "EUR",
+      "shipping": 14.49,
+      "fees": null,
+      "sellerCountry": "DE",
+      "shipsToPL": true,
+      "saleType": "fixed",
+      "authenticity": "unverified",
+      "evidenceUrl": null,
+      "verifiedAt": null,
+      "firstSeen": "2027-01-02T08:54:20.878912+00:00",
+      "lastSeen": "2027-01-02T08:54:20.878912+00:00",
+      "evidenceNote": "Niebieski podpis M12 na srebrnej naklejce poniżej sylwetki. Numer 43/50 po prawej. Identyczne zdjęcie jak w zakończonej ofercie 236644927056. eBay podał koszt dostawy do Polski.",
+      "active": true,
+      "checkedBy": "production-api-and-photo-review",
+      "history": [
+        {
+          "at": "2027-01-02T08:54:20.878912+00:00",
+          "price": 189.0
+        }
+      ],
+      "signatureEvidence": {
+        "visibleSignature": true,
+        "imageUrl": "https://i.ebayimg.com/images/g/r-0AAeSwzGxpl4GZ/s-l1600.jpg",
+        "imageType": "listing",
+        "note": "Niebieski podpis M12 na srebrnej naklejce poniżej sylwetki. Numer 43/50 po prawej. Identyczne zdjęcie jak w zakończonej ofercie 236644927056."
+      }
+    },
+    {
       "id": "ebay:v1|256550888446|0",
       "source": "eBay",
       "player": "nazario",
@@ -9435,7 +9537,7 @@
       "verifiedAt": null,
       "evidenceNote": "Niebieski podpis na srebrnej naklejce u dołu karty, pod napisem MARCELO. Po prawej żółty fragment koszulki reprezentacji Brazylii. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "firstSeen": "2026-12-16T10:52:47.940998+00:00",
-      "lastSeen": "2027-01-01T09:51:42.397997+00:00",
+      "lastSeen": "2027-01-02T08:54:18.651318+00:00",
       "active": true,
       "history": [
         {
@@ -9504,6 +9606,10 @@
         },
         {
           "at": "2027-01-01T09:51:42.397997+00:00",
+          "price": 153.75
+        },
+        {
+          "at": "2027-01-02T08:54:18.651318+00:00",
           "price": 153.75
         }
       ],
@@ -9934,7 +10040,7 @@
       "evidenceNote": "Ciemny podpis na złotej cyfrze 1 numeru 10. Sprzedawca wskazuje zakup w second-handzie i nie potwierdza autentyczności. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-12-03T08:09:38.989862+00:00",
-      "lastSeen": "2027-01-01T09:51:41.939105+00:00",
+      "lastSeen": "2027-01-02T08:54:18.115268+00:00",
       "active": true,
       "history": [
         {
@@ -10055,6 +10161,10 @@
         },
         {
           "at": "2027-01-01T09:51:41.939105+00:00",
+          "price": 123.0
+        },
+        {
+          "at": "2027-01-02T08:54:18.115268+00:00",
           "price": 123.0
         }
       ],
@@ -10193,7 +10303,7 @@
       "evidenceNote": "Ciemny podpis biegnie ukośnie na żółtym materiale nad logo Nike. Osobne zdjęcie pokazuje naszywkę R9. Pochodzenie podane przez sprzedającego pozostaje niepotwierdzone. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-12-08T06:59:32.947010+00:00",
-      "lastSeen": "2027-01-01T09:51:40.408371+00:00",
+      "lastSeen": "2027-01-02T08:54:17.375260+00:00",
       "active": true,
       "history": [
         {
@@ -10294,6 +10404,10 @@
         },
         {
           "at": "2027-01-01T09:51:40.408371+00:00",
+          "price": 220.17
+        },
+        {
+          "at": "2027-01-02T08:54:17.375260+00:00",
           "price": 220.17
         }
       ],
@@ -10420,7 +10534,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-20T07:57:18.168546+00:00",
-      "lastSeen": "2027-01-01T09:51:39.692767+00:00",
+      "lastSeen": "2027-01-02T08:54:16.623573+00:00",
       "evidenceNote": "Ciemny podpis poniżej niebieskiej cyfry 7 na białym materiale na plecach. Certyfikat deklarowany przez sprzedawcę. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -10468,6 +10582,10 @@
         {
           "at": "2027-01-01T09:51:39.692767+00:00",
           "price": 149.99
+        },
+        {
+          "at": "2027-01-02T08:54:16.623573+00:00",
+          "price": 149.99
         }
       ],
       "signatureEvidence": {
@@ -10496,7 +10614,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-20T07:57:20.676526+00:00",
-      "lastSeen": "2027-01-01T09:51:41.847318+00:00",
+      "lastSeen": "2027-01-02T08:54:18.209958+00:00",
       "evidenceNote": "Ciemny podpis biegnie pionowo po prawej części złotej cyfry 0 na plecach. Certyfikat deklarowany przez sprzedawcę. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -10551,6 +10669,10 @@
         },
         {
           "at": "2027-01-01T09:51:41.847318+00:00",
+          "price": 149.99
+        },
+        {
+          "at": "2027-01-02T08:54:18.209958+00:00",
           "price": 149.99
         }
       ],
@@ -11983,7 +12105,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-12T07:05:15.422689+00:00",
-      "lastSeen": "2027-01-01T09:51:39.723605+00:00",
+      "lastSeen": "2027-01-02T08:54:16.806065+00:00",
       "evidenceNote": "Ciemny podpis między herbem a logo Adidas, nad napisem TeamViewer. Na zbliżeniu widać atrament na materiale. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -12042,6 +12164,10 @@
         },
         {
           "at": "2027-01-01T09:51:39.723605+00:00",
+          "price": 461.25
+        },
+        {
+          "at": "2027-01-02T08:54:16.806065+00:00",
           "price": 461.25
         }
       ],
@@ -12337,7 +12463,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-12T07:05:15.390553+00:00",
-      "lastSeen": "2027-01-01T09:51:40.213985+00:00",
+      "lastSeen": "2027-01-02T08:54:16.648038+00:00",
       "evidenceNote": "Jasny podpis biegnie ukośnie wzdłuż ciemnej cyfry 7 na plecach. Certyfikat deklarowany przez sprzedawcę. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -12404,6 +12530,10 @@
         },
         {
           "at": "2027-01-01T09:51:40.213985+00:00",
+          "price": 430.5
+        },
+        {
+          "at": "2027-01-02T08:54:16.648038+00:00",
           "price": 430.5
         }
       ],
@@ -13254,7 +13384,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-17T10:08:07.364Z",
-      "lastSeen": "2027-01-01T09:51:38.120655+00:00",
+      "lastSeen": "2027-01-02T08:54:15.968018+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Niebieski podpis na białym polu pod wizerunkiem Zidane’a w koszulce Francji. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "signatureEvidence": {
@@ -13399,6 +13529,10 @@
         {
           "at": "2027-01-01T09:51:38.120655+00:00",
           "price": 300.0
+        },
+        {
+          "at": "2027-01-02T08:54:15.968018+00:00",
+          "price": 300.0
         }
       ]
     },
@@ -13422,7 +13556,7 @@
       "evidenceNote": "Niebieski podpis na jasnym panelu pod portretem Ronaldinho w stroju Barcelony. eBay podał koszt dostawy do Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-12-03T08:09:38.417216+00:00",
-      "lastSeen": "2027-01-01T09:51:41.805054+00:00",
+      "lastSeen": "2027-01-02T08:54:17.958048+00:00",
       "active": true,
       "history": [
         {
@@ -13531,6 +13665,10 @@
         },
         {
           "at": "2027-01-01T09:51:41.805054+00:00",
+          "price": 1999.99
+        },
+        {
+          "at": "2027-01-02T08:54:17.958048+00:00",
           "price": 1999.99
         }
       ],
@@ -13840,7 +13978,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-17T08:25:47.571744+00:00",
-      "lastSeen": "2027-01-01T09:51:38.627322+00:00",
+      "lastSeen": "2027-01-02T08:54:15.968524+00:00",
       "evidenceNote": "Niebieski podpis biegnie ukośnie przez metaliczny panel nad portretem Zidane’a w pasiastym stroju Juventusu. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -13907,6 +14045,10 @@
         },
         {
           "at": "2027-01-01T09:51:38.627322+00:00",
+          "price": 215.25
+        },
+        {
+          "at": "2027-01-02T08:54:15.968524+00:00",
           "price": 215.25
         }
       ],
@@ -13980,7 +14122,7 @@
       "evidenceNote": "Niebieski podpis poniżej portretu Ronaldinho w koszulce PSG. Na dole po prawej numer 03/10. eBay podał koszt dostawy do Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-12-03T08:09:38.379632+00:00",
-      "lastSeen": "2027-01-01T09:51:41.775687+00:00",
+      "lastSeen": "2027-01-02T08:54:17.690347+00:00",
       "active": true,
       "history": [
         {
@@ -14094,6 +14236,10 @@
         {
           "at": "2027-01-01T09:51:41.775687+00:00",
           "price": 1800.0
+        },
+        {
+          "at": "2027-01-02T08:54:17.690347+00:00",
+          "price": 1800.0
         }
       ],
       "checkedBy": "production-api-and-photo-review",
@@ -14124,7 +14270,7 @@
       "verifiedAt": null,
       "evidenceNote": "Niebieski podpis M12 na jasnym panelu pod sylwetką Marcelo i obok numeru 12. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "firstSeen": "2026-12-09T08:35:28.995856+00:00",
-      "lastSeen": "2027-01-01T09:51:42.429536+00:00",
+      "lastSeen": "2027-01-02T08:54:18.614563+00:00",
       "active": true,
       "history": [
         {
@@ -14222,6 +14368,10 @@
         {
           "at": "2027-01-01T09:51:42.429536+00:00",
           "price": 150.08
+        },
+        {
+          "at": "2027-01-02T08:54:18.614563+00:00",
+          "price": 150.08
         }
       ],
       "checkedBy": "production-api-and-photo-review",
@@ -14295,7 +14445,7 @@
       "evidenceNote": "Czarny odręczny podpis na białej cyfrze7 na plecach granatowo-żółtej koszulki Ronaldo. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-11-17T10:09:36.096Z",
-      "lastSeen": "2027-01-01T09:51:39.678268+00:00",
+      "lastSeen": "2027-01-02T08:54:16.777906+00:00",
       "active": true,
       "history": [
         {
@@ -14412,6 +14562,10 @@
         },
         {
           "at": "2027-01-01T09:51:39.678268+00:00",
+          "price": 399.0
+        },
+        {
+          "at": "2027-01-02T08:54:16.777906+00:00",
           "price": 399.0
         }
       ],
@@ -14741,7 +14895,7 @@
       "evidenceNote": "Niebieski podpis Ronaldinho w górnym jasnym panelu. Drugi podpis, Eto’o, jest w dolnym panelu. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-06T07:04:07.082618+00:00",
-      "lastSeen": "2027-01-01T09:51:42.126959+00:00",
+      "lastSeen": "2027-01-02T08:54:17.924449+00:00",
       "active": true,
       "history": [
         {
@@ -14814,6 +14968,10 @@
         },
         {
           "at": "2027-01-01T09:51:42.126959+00:00",
+          "price": 2280.0
+        },
+        {
+          "at": "2027-01-02T08:54:17.924449+00:00",
           "price": 2280.0
         }
       ],
@@ -15090,7 +15248,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-17T10:08:16.790Z",
-      "lastSeen": "2027-01-01T09:51:39.768310+00:00",
+      "lastSeen": "2027-01-02T08:54:16.857436+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Czarny podpis przechodzi przez portret i czerwoną koszulkę na naklejce Euro 2020. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "signatureEvidence": {
@@ -15234,6 +15392,10 @@
         },
         {
           "at": "2027-01-01T09:51:39.768310+00:00",
+          "price": 399.99
+        },
+        {
+          "at": "2027-01-02T08:54:16.857436+00:00",
           "price": 399.99
         }
       ]
@@ -16922,7 +17084,7 @@
       "evidenceNote": "Niebieski podpis na jasnym polu pod sylwetką Ronaldinho. eBay podał koszt dostawy do Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-12-03T08:09:38.404823+00:00",
-      "lastSeen": "2027-01-01T09:51:41.880359+00:00",
+      "lastSeen": "2027-01-02T08:54:17.743160+00:00",
       "active": true,
       "history": [
         {
@@ -17043,6 +17205,10 @@
         },
         {
           "at": "2027-01-01T09:51:41.880359+00:00",
+          "price": 1599.99
+        },
+        {
+          "at": "2027-01-02T08:54:17.743160+00:00",
           "price": 1599.99
         }
       ],
@@ -17508,7 +17674,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-21T09:18:31Z",
-      "lastSeen": "2027-01-01T09:51:41.217287+00:00",
+      "lastSeen": "2027-01-02T08:54:17.434220+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Ciemny podpis na żółtym materiale po lewej od zielonej cyfry 9. eBay podał koszt dostawy do Polski.",
       "signatureEvidence": {
@@ -17668,6 +17834,10 @@
         },
         {
           "at": "2027-01-01T09:51:41.217287+00:00",
+          "price": 290.0
+        },
+        {
+          "at": "2027-01-02T08:54:17.434220+00:00",
           "price": 290.0
         }
       ]
@@ -18231,7 +18401,7 @@
       "evidenceNote": "Czarny podpis na białej cyfrze 1 w numerze 10 z tyłu niebiesko-czarnej koszulki Interu. eBay podał koszt dostawy do Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-11-19T08:23:40.403Z",
-      "lastSeen": "2027-01-01T09:51:47.096393+00:00",
+      "lastSeen": "2027-01-02T08:54:22.045272+00:00",
       "active": true,
       "history": [
         {
@@ -18333,6 +18503,10 @@
         {
           "at": "2027-01-01T09:51:47.096393+00:00",
           "price": 360.0
+        },
+        {
+          "at": "2027-01-02T08:54:22.045272+00:00",
+          "price": 360.0
         }
       ],
       "checkedBy": "production-api-and-photo-review",
@@ -18363,7 +18537,7 @@
       "evidenceNote": "Czarny odręczny podpis pionowo na białym materiale na lewo od cyfry1 numeru10, na plecach koszulki Francji2006. eBay podał koszt dostawy do Polski.",
       "verifiedAt": null,
       "firstSeen": "2026-11-17T10:08:55.466Z",
-      "lastSeen": "2027-01-01T09:51:38.130985+00:00",
+      "lastSeen": "2027-01-02T08:54:15.961689+00:00",
       "active": true,
       "history": [
         {
@@ -18481,6 +18655,10 @@
         {
           "at": "2027-01-01T09:51:38.130985+00:00",
           "price": 380.0
+        },
+        {
+          "at": "2027-01-02T08:54:15.961689+00:00",
+          "price": 380.0
         }
       ],
       "checkedBy": "production-api-and-photo-review",
@@ -18553,7 +18731,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-17T10:08:29.526Z",
-      "lastSeen": "2027-01-01T09:51:39.644825+00:00",
+      "lastSeen": "2027-01-02T08:54:16.490388+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Czarny podpis przez tors Cristiano na karcie Panini Hero 205. eBay podał koszt dostawy do Polski.",
       "signatureEvidence": {
@@ -18682,6 +18860,10 @@
         {
           "at": "2027-01-01T09:51:39.644825+00:00",
           "price": 349.99
+        },
+        {
+          "at": "2027-01-02T08:54:16.490388+00:00",
+          "price": 349.99
         }
       ]
     },
@@ -18761,7 +18943,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-17T10:08:27.939Z",
-      "lastSeen": "2027-01-01T09:51:38.590016+00:00",
+      "lastSeen": "2027-01-02T08:54:15.961250+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Czarny podpis na dolnej połowie portretu Cristiano w koszulce Juventusu. eBay podał koszt dostawy do Polski.",
       "signatureEvidence": {
@@ -18905,6 +19087,10 @@
         },
         {
           "at": "2027-01-01T09:51:38.590016+00:00",
+          "price": 299.99
+        },
+        {
+          "at": "2027-01-02T08:54:15.961250+00:00",
           "price": 299.99
         }
       ]
@@ -19064,7 +19250,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-10T06:59:25.960204+00:00",
-      "lastSeen": "2027-01-01T09:51:42.901950+00:00",
+      "lastSeen": "2027-01-02T08:54:18.990403+00:00",
       "evidenceNote": "Ciemny, poziomy podpis poniżej środka napisu Fly Better, o innym przebiegu niż w dwóch pozostałych ogłoszeniach tego sprzedawcy. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -19160,6 +19346,10 @@
         {
           "at": "2027-01-01T09:51:42.901950+00:00",
           "price": 167.6
+        },
+        {
+          "at": "2027-01-02T08:54:18.990403+00:00",
+          "price": 167.6
         }
       ],
       "signatureEvidence": {
@@ -19188,7 +19378,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-10T06:59:25.964635+00:00",
-      "lastSeen": "2027-01-01T09:51:43.087257+00:00",
+      "lastSeen": "2027-01-02T08:54:18.939295+00:00",
       "evidenceNote": "Ciemny podpis na przodzie pod napisem Emirates Fly Better, z zawinięciem pisaka po prawej stronie. Zdjęcia z podpisywania powtarzają się w ofertach. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -19284,6 +19474,10 @@
         {
           "at": "2027-01-01T09:51:43.087257+00:00",
           "price": 167.6
+        },
+        {
+          "at": "2027-01-02T08:54:18.939295+00:00",
+          "price": 167.6
         }
       ],
       "signatureEvidence": {
@@ -19312,7 +19506,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-11T08:06:56.238134+00:00",
-      "lastSeen": "2027-01-01T09:51:43.083170+00:00",
+      "lastSeen": "2027-01-02T08:54:18.947423+00:00",
       "evidenceNote": "Ciemny podpis poniżej napisu Emirates Fly Better, po środku z wąską pętlą po prawej. Na zbliżeniu przebieg podpisu różni się od trzech wcześniej sprawdzonych sztuk. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -19404,6 +19598,10 @@
         {
           "at": "2027-01-01T09:51:43.083170+00:00",
           "price": 167.6
+        },
+        {
+          "at": "2027-01-02T08:54:18.947423+00:00",
+          "price": 167.6
         }
       ],
       "signatureEvidence": {
@@ -19432,7 +19630,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-10T06:59:25.825139+00:00",
-      "lastSeen": "2027-01-01T09:51:43.158138+00:00",
+      "lastSeen": "2027-01-02T08:54:19.146513+00:00",
       "evidenceNote": "Ciemny podpis pod napisem Fly Better, po lewej stronie na przodzie. Zdjęcia z podpisywania sprzedawca wykorzystuje w kilku ogłoszeniach. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -19527,6 +19725,10 @@
         },
         {
           "at": "2027-01-01T09:51:43.158138+00:00",
+          "price": 167.6
+        },
+        {
+          "at": "2027-01-02T08:54:19.146513+00:00",
           "price": 167.6
         }
       ],
@@ -20450,7 +20652,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-19T08:24:02.121Z",
-      "lastSeen": "2027-01-01T09:51:41.067290+00:00",
+      "lastSeen": "2027-01-02T08:54:17.628164+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Cienki ciemny podpis na białym pasie po lewej od czarnej cyfry 9, na zdjęciu pokazowym sprzedawcy. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "signatureEvidence": {
@@ -20582,6 +20784,10 @@
         },
         {
           "at": "2027-01-01T09:51:41.067290+00:00",
+          "price": 500.0
+        },
+        {
+          "at": "2027-01-02T08:54:17.628164+00:00",
           "price": 500.0
         }
       ]
@@ -20973,10 +21179,10 @@
       "title": "Ronaldinho — żółto-zielona koszulka Brazylii nr 10, bez certyfikatu",
       "url": "https://www.ebay.de/itm/820518221472",
       "image": "https://i.ebayimg.com/images/g/aecAAeSwjwZrLFrx/s-l1600.jpg",
-      "price": 159.9,
+      "price": 117.44,
       "currency": "GBP",
-      "shipping": 21.8,
-      "fees": 23.85,
+      "shipping": 19.78,
+      "fees": 5.12,
       "sellerCountry": "GB",
       "shipsToPL": true,
       "saleType": "fixed",
@@ -20984,7 +21190,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-24T07:05:20.658991+00:00",
-      "lastSeen": "2027-01-01T09:51:42.300395+00:00",
+      "lastSeen": "2027-01-02T08:54:18.291731+00:00",
       "evidenceNote": "Srebrno-biały podpis biegnie pionowo po zielonej kropkowanej jedynce numeru 10 na plecach, pod nazwiskiem. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -21024,6 +21230,10 @@
         {
           "at": "2027-01-01T09:51:42.300395+00:00",
           "price": 159.9
+        },
+        {
+          "at": "2027-01-02T08:54:18.291731+00:00",
+          "price": 117.44
         }
       ],
       "signatureEvidence": {
@@ -21033,7 +21243,7 @@
         "note": "Srebrno-biały podpis biegnie pionowo po zielonej kropkowanej jedynce numeru 10 na plecach, pod nazwiskiem."
       },
       "feeQuote": {
-        "value": 23.85,
+        "value": 5.12,
         "currency": "GBP",
         "type": "estimated import fee",
         "estimated": true,
@@ -21494,7 +21704,7 @@
       "evidenceNote": "Na zdjęciu katalogowym jasny podpis po prawej stronie zielonej cyfry 9 na plecach. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-07T07:03:48.227521+00:00",
-      "lastSeen": "2027-01-01T09:51:40.315064+00:00",
+      "lastSeen": "2027-01-02T08:54:17.362507+00:00",
       "active": true,
       "history": [
         {
@@ -21600,6 +21810,10 @@
         {
           "at": "2027-01-01T09:51:40.315064+00:00",
           "price": 450.0
+        },
+        {
+          "at": "2027-01-02T08:54:17.362507+00:00",
+          "price": 450.0
         }
       ],
       "checkedBy": "production-api-and-photo-review",
@@ -21679,7 +21893,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-17T10:08:50.813Z",
-      "lastSeen": "2027-01-01T09:51:38.152665+00:00",
+      "lastSeen": "2027-01-02T08:54:15.828480+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Ciemny podpis na białym materiale poniżej cyfry 10. eBay podał koszt dostawy do Polski.",
       "signatureEvidence": {
@@ -21819,6 +22033,10 @@
         },
         {
           "at": "2027-01-01T09:51:38.152665+00:00",
+          "price": 315.0
+        },
+        {
+          "at": "2027-01-02T08:54:15.828480+00:00",
           "price": 315.0
         }
       ]
@@ -22570,7 +22788,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-19T08:20:40.979Z",
-      "lastSeen": "2027-01-01T09:51:40.254283+00:00",
+      "lastSeen": "2027-01-02T08:54:17.059108+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Niebieski podpis w dolnej srebrnej części karty Origins Inter, egzemplarz 03/35. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "signatureEvidence": {
@@ -22711,6 +22929,10 @@
         {
           "at": "2027-01-01T09:51:40.254283+00:00",
           "price": 547.4
+        },
+        {
+          "at": "2027-01-02T08:54:17.059108+00:00",
+          "price": 547.4
         }
       ]
     },
@@ -22775,7 +22997,7 @@
       "verifiedAt": null,
       "evidenceNote": "Niebieski odręczny podpis na jasnej holograficznej naklejce w dolnej połowie Topps I Rossoneri, pod Ronaldo w AC Milan;45/49. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "firstSeen": "2026-11-21T09:18:31Z",
-      "lastSeen": "2027-01-01T09:51:40.271375+00:00",
+      "lastSeen": "2027-01-02T08:54:17.140532+00:00",
       "active": true,
       "history": [
         {
@@ -22888,6 +23110,10 @@
         },
         {
           "at": "2027-01-01T09:51:40.271375+00:00",
+          "price": 346.37
+        },
+        {
+          "at": "2027-01-02T08:54:17.140532+00:00",
           "price": 346.37
         }
       ],
@@ -23095,7 +23321,7 @@
       "verifiedAt": null,
       "active": true,
       "firstSeen": "2026-11-27T08:05:07.360214+00:00",
-      "lastSeen": "2027-01-01T09:51:38.615874+00:00",
+      "lastSeen": "2027-01-02T08:54:15.968982+00:00",
       "checkedBy": "production-api-and-photo-review",
       "evidenceNote": "Czarny podpis markerem po skosie przez sylwetkę Cristiano w czerwonej koszulce. eBay podał koszt dostawy do Polski. W cenie eBay uwzględnia VAT dla Polski.",
       "signatureEvidence": {
@@ -23247,6 +23473,10 @@
         },
         {
           "at": "2027-01-01T09:51:38.615874+00:00",
+          "price": 121.77
+        },
+        {
+          "at": "2027-01-02T08:54:15.968982+00:00",
           "price": 121.77
         }
       ],
@@ -23528,7 +23758,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-12-14T08:06:47.985386+00:00",
-      "lastSeen": "2027-01-01T09:51:47.217965+00:00",
+      "lastSeen": "2027-01-02T08:54:22.246929+00:00",
       "evidenceNote": "Ciemny podpis biegnie wzdłuż pierwszej złotej cyfry 1 na plecach, poniżej jej zagięcia. eBay podał koszt dostawy do Polski. Koszt importu niepotwierdzony.",
       "active": true,
       "checkedBy": "production-api-and-photo-review",
@@ -23591,6 +23821,10 @@
         },
         {
           "at": "2027-01-01T09:51:47.217965+00:00",
+          "price": 299.0
+        },
+        {
+          "at": "2027-01-02T08:54:22.246929+00:00",
           "price": 299.0
         }
       ],
@@ -24610,7 +24844,7 @@
       "active": true,
       "evidenceNote": "Aktywny zakup z Przesyłką OLX. Odrębny egzemplarz od OLX 1084475710, co widać po ułożeniu podpisu. Koszt przesyłki, ochrony i autentyczność podpisu niepotwierdzone.",
       "firstSeen": "2026-12-04T07:04:16.260111+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-12-04T07:04:16.260111+00:00",
@@ -24726,6 +24960,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 1850.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 1850.0
         }
       ],
@@ -24906,7 +25144,7 @@
       "active": true,
       "evidenceNote": "Aktywny zakup z Przesyłką OLX, brak dokładnej wyceny wysyłki i ochrony. Według sprzedającego rama w komplecie. Ta sama koszulka i fotografia na Vinted 9892843448. Autentyczności nie zweryfikowano niezależnie.",
       "firstSeen": "2026-12-04T07:04:16.260111+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-12-04T07:04:16.260111+00:00",
@@ -25023,6 +25261,10 @@
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
           "price": 900.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
+          "price": 900.0
         }
       ],
       "checkedBy": "public-listing-and-photo-review",
@@ -25054,7 +25296,7 @@
       "active": true,
       "evidenceNote": "Srebrny podpis biegnie wzdłuż pionowej kreski pierwszej zielonej cyfry 1 na żółtej koszulce. Poniżej podpisu widoczna naklejka uwierzytelniająca. Ogłoszenie aktywne. Używana, stan bardzo dobry według sprzedającego. Sprzedający deklaruje Beckett; certyfikatu nie potwierdzono niezależnie. Odbiór osobisty wskazany w opisie, brak wyceny dostawy i brak Przesyłki OLX dla tej oferty.",
       "firstSeen": "2026-12-09T07:50:51.518705+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-12-09T07:50:51.518705+00:00",
@@ -25150,6 +25392,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 3600.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 3600.0
         }
       ],
@@ -25550,7 +25796,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-11-30T08:55:10.630309+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-11-30T08:55:10.630309+00:00",
@@ -25670,6 +25916,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 8567.19
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 8567.19
         }
       ],
@@ -25913,7 +26163,7 @@
       "evidenceNote": "Złoty podpis na przodzie turkusowej koszulki nad i po prawej stronie czerwonej siódemki. Kup teraz. Stan wg sprzedającego: bardzo dobry. Wysyłka widoczna od 5,89 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-23T08:02:28.550582+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -25961,6 +26211,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 1000.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 1000.0
         }
       ]
@@ -26061,7 +26315,7 @@
       "evidenceNote": "Niebieski podpis w dolnej części karty, na srebrnym panelu pod nazwiskiem; żółty patch osobno po prawej. Kup teraz. Stan wg sprzedającego: bardzo dobry. Wysyłka widoczna od 5,89 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-09T08:37:45.647474+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "history": [
         {
@@ -26150,6 +26404,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 800.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 800.0
         }
       ],
@@ -26422,7 +26680,7 @@
       "active": true,
       "evidenceNote": "Niebieski podpis na dolnym jasnym panelu pod portretem Ronaldo w żółtym stroju Brazylii. Kup teraz. Stan wg sprzedającego: nowy bez metki. Wysyłka widoczna od 14,32 zł. Koszt do polskiego adresu niepotwierdzony.",
       "firstSeen": "2026-12-02T07:04:28.232189+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-12-02T07:04:28.232189+00:00",
@@ -26514,6 +26772,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 2019.35
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 2019.35
         }
       ],
@@ -26842,7 +27104,7 @@
       "active": true,
       "evidenceNote": "Czarny gruby podpis markerem przecina grafikę w dolnej części portretu w koszulce Juventusu, poniżej i częściowo nad napisem Jeep. Kup teraz. Stan wg sprzedającego: bardzo dobry. Wysyłka widoczna od 20,45 zł. Koszt do polskiego adresu niepotwierdzony.",
       "firstSeen": "2026-12-01T07:03:18.451782+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-12-01T07:03:18.451782+00:00",
@@ -26958,6 +27220,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 179.75
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 179.75
         }
       ],
@@ -27277,7 +27543,7 @@
       "evidenceNote": "Niebieski podpis M12 na jasnym panelu Topps, poniżej portretu Marcelo. Kup teraz. Stan wg sprzedającego: bardzo dobry. Wysyłka widoczna od 5,89 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-17T08:30:19.422554+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "history": [
         {
@@ -27343,6 +27609,10 @@
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
           "price": 830.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
+          "price": 830.0
         }
       ],
       "checkedBy": "public-listing-and-photo-review",
@@ -27373,7 +27643,7 @@
       "evidenceNote": "Dwa niebieskie podpisy: Bellingham w górnym panelu i Zidane w dolnym, nad nazwiskiem Zidane. Kup teraz. Stan wg sprzedającego: nowy bez metki. Wysyłka widoczna od 7,05 zł. Koszt do polskiego adresu niepotwierdzony. Na zdjęciu etykieta PSA 8 / AUTO 10 nr 181909884. Autentyczności nie zweryfikowano niezależnie.",
       "verifiedAt": null,
       "firstSeen": "2026-12-20T07:59:15.291067+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -27433,6 +27703,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 15000.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 15000.0
         }
       ]
@@ -27513,7 +27787,7 @@
       "evidenceNote": "Niebieski podpis Ronaldinho na jasnym panelu pod portretem w barwach Barcelony. Z lewej numer 05/25 i złota ramka otaczająca kartę. Kup teraz. Stan wg sprzedającego: nowy bez metki. Wysyłka widoczna od 21,06 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-26T09:06:04.783401+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -27546,6 +27820,10 @@
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
           "price": 7014.65
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
+          "price": 7014.65
         }
       ]
     },
@@ -27569,7 +27847,7 @@
       "evidenceNote": "Niebieski podpis na jasnym polu poniżej sylwetki Zidane’a i numer 09/10 w lewym dolnym rogu. Kup teraz. Stan wg sprzedającego: nowy bez metki. Wysyłka widoczna od 5,89 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-27T10:14:22.529416+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -27602,6 +27880,10 @@
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
           "price": 2999.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
+          "price": 2999.0
         }
       ]
     },
@@ -27625,7 +27907,7 @@
       "evidenceNote": "Niebieski podpis na jasnym panelu na prawo od sylwetki Zidane’a w stroju Realu Madryt. Kup teraz. Stan wg sprzedającego: bardzo dobry. Wysyłka widoczna od 5,89 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-27T10:14:22.529416+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -27658,6 +27940,10 @@
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
           "price": 1200.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
+          "price": 1200.0
         }
       ]
     },
@@ -27681,7 +27967,7 @@
       "evidenceNote": "Niebieski podpis na srebrnym panelu poniżej nazwiska Ronaldo. Nad podpisem portret Ronaldo Nazário w żółtej koszulce Brazylii nr 9. Kup teraz. Stan wg sprzedającego: bardzo dobry. Wysyłka widoczna od 20,45 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-31T08:16:46.531495+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -27697,6 +27983,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 1258.22
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 1258.22
         }
       ]
@@ -28065,7 +28355,7 @@
       "evidenceNote": "Ciemny podpis na białej tkaninie po lewej stronie złotej siódemki. Kup teraz. Stan wg sprzedającego: dobry. Wysyłka widoczna od 5,89 zł. Koszt do polskiego adresu niepotwierdzony.",
       "verifiedAt": null,
       "firstSeen": "2026-12-18T08:51:02.596188+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "active": true,
       "checkedBy": "public-listing-and-photo-review",
       "signatureEvidence": {
@@ -28133,6 +28423,10 @@
         },
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
+          "price": 2500.0
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
           "price": 2500.0
         }
       ]
@@ -28598,7 +28892,7 @@
       "evidenceUrl": null,
       "verifiedAt": null,
       "firstSeen": "2026-11-30T08:55:10.630309+00:00",
-      "lastSeen": "2027-01-01T09:53:51.558082+00:00",
+      "lastSeen": "2027-01-02T09:06:10.807771+00:00",
       "history": [
         {
           "at": "2026-11-30T08:55:10.630309+00:00",
@@ -28719,6 +29013,10 @@
         {
           "at": "2027-01-01T09:53:51.558082+00:00",
           "price": 1999.99
+        },
+        {
+          "at": "2027-01-02T09:06:10.807771+00:00",
+          "price": 1999.99
         }
       ],
       "price": 1999.99,
@@ -28817,16 +29115,16 @@
       "checkedAt": "2027-01-02T06:20:29Z",
       "lastSuccessAt": "2027-01-02T06:20:29Z",
       "agent": {
-        "checkedAt": "2027-01-01T09:52:23.113373+00:00",
-        "offers": 36,
+        "checkedAt": "2027-01-02T09:06:10.480022+00:00",
+        "offers": 37,
         "scope": "partial",
-        "message": "Szczegóły eBay: 71 prób. Sprawdzono dostępność, koszty i zdjęcia 36 aktywnych ofert. Odrzucono nadruki na naklejkach i koszulki CR7 z opisem przypisującym egzemplarz Messiemu. Zestaw Topps Match Attax zawierał tę samą podpisaną kartę Cristiano co istniejąca oferta pojedyncza. Zestaw podpisów Brazylii był na kartce, poza zakresem. Odrzucono kolejną koszulkę z rozbieżnością między opisem Nazário i zdjęciem Ronaldinho. W radarze Yamala, Xaviego, Maradony i Ibrahimovicia nie potwierdzono oferty z trzema zgodnymi porównaniami."
+        "message": "Szczegóły eBay: 66 prób. Sprawdzono dostępność, koszty i zdjęcia 37 aktywnych ofert. Odrzucono nadruki na naklejkach i koszulki CR7 z opisem przypisującym egzemplarz Messiemu. Zestaw Topps Match Attax zawierał tę samą podpisaną kartę Cristiano co istniejąca oferta pojedyncza. Zestaw podpisów Brazylii był na kartce, poza zakresem. Odrzucono kolejną koszulkę z rozbieżnością między opisem Nazário i zdjęciem Ronaldinho. Rozpoznano wznowienie karty Marcelo 43/50 po zdjęciu. Radar Kaká, Salaha, Pelégo i Ibrahimovicia bez oferty z trzema zgodnymi porównaniami."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:52:23.113373+00:00",
+        "at": "2027-01-02T09:06:10.480022+00:00",
         "status": "agent_checked",
         "scope": "partial",
-        "message": "Szczegóły eBay: 71 prób. Sprawdzono dostępność, koszty i zdjęcia 36 aktywnych ofert. Odrzucono nadruki na naklejkach i koszulki CR7 z opisem przypisującym egzemplarz Messiemu. Zestaw Topps Match Attax zawierał tę samą podpisaną kartę Cristiano co istniejąca oferta pojedyncza. Zestaw podpisów Brazylii był na kartce, poza zakresem. Odrzucono kolejną koszulkę z rozbieżnością między opisem Nazário i zdjęciem Ronaldinho. W radarze Yamala, Xaviego, Maradony i Ibrahimovicia nie potwierdzono oferty z trzema zgodnymi porównaniami."
+        "message": "Szczegóły eBay: 66 prób. Sprawdzono dostępność, koszty i zdjęcia 37 aktywnych ofert. Odrzucono nadruki na naklejkach i koszulki CR7 z opisem przypisującym egzemplarz Messiemu. Zestaw Topps Match Attax zawierał tę samą podpisaną kartę Cristiano co istniejąca oferta pojedyncza. Zestaw podpisów Brazylii był na kartce, poza zakresem. Odrzucono kolejną koszulkę z rozbieżnością między opisem Nazário i zdjęciem Ronaldinho. Rozpoznano wznowienie karty Marcelo 43/50 po zdjęciu. Radar Kaká, Salaha, Pelégo i Ibrahimovicia bez oferty z trzema zgodnymi porównaniami."
       }
     },
     {
@@ -28837,13 +29135,13 @@
       "checkedAt": null,
       "lastSuccessAt": null,
       "agent": {
-        "checkedAt": "2027-01-01T09:53:51.558082+00:00",
-        "offers": 14,
+        "checkedAt": "2027-01-02T09:06:10.807771+00:00",
+        "offers": 13,
         "scope": "partial",
         "message": "Sprawdzono zapisane okazje i osobne zapytania Topps i Panini. Brak nowej oferty poniżej 1000 PLN."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:51.558082+00:00",
+        "at": "2027-01-02T09:06:10.807771+00:00",
         "status": "agent_checked",
         "scope": "partial",
         "message": "Sprawdzono zapisane okazje i osobne zapytania Topps i Panini. Brak nowej oferty poniżej 1000 PLN."
@@ -28857,13 +29155,13 @@
       "checkedAt": null,
       "lastSuccessAt": null,
       "agent": {
-        "checkedAt": "2027-01-01T09:53:51.558082+00:00",
+        "checkedAt": "2027-01-02T09:06:10.807771+00:00",
         "offers": 3,
         "scope": "partial",
         "message": "Sprawdzono zapisane oferty OLX oraz pierwsze strony wyników."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:51.558082+00:00",
+        "at": "2027-01-02T09:06:10.807771+00:00",
         "status": "agent_checked",
         "scope": "partial",
         "message": "Sprawdzono zapisane oferty OLX oraz pierwsze strony wyników."
@@ -28873,40 +29171,40 @@
       "name": "Allegro",
       "url": "https://allegro.pl",
       "status": "agent_checked",
-      "message": "Barcelona 2425 zł + 40 zł, PSG 2025 zł + 40 zł. Zakończoną ofertę Barcelona 19254332079 zastąpiła 19267224680 z tym samym zdjęciem za 2499 zł + 20 zł. AC Milan 2499 zł + 20 zł oraz Barcelona 1999 zł + 40 zł nadal powyżej pułapu. Karta Topps CR7 7199,95 zł + 34,99 zł. Nie potwierdzono żadnej nowej oferty do 1500 zł z dostawą. W Chrome odczytano 15 pierwszych stron wyszukiwania Topps, Panini i charytatywnych koszulek dla pięciu zawodników po ponowieniu. Odczytano dwie aktualne aukcje Ronaldinho i ich zdjęcia oraz trzy archiwalne aukcje CR7.",
+      "message": "Barcelona 2425 zł + 40 zł, PSG 2025 zł + 40 zł, bez zmian. Nowa aukcja Cristiano Real Madryt 19268273090 powyżej pułapu, 3799 zł + 40 zł do 4 stycznia 22:39 CET, bez licytujących. Wznowienie Ronaldinho 19267224680 nadal 2499 zł + 20 zł. Brak nowej oferty do 1500 zł z dostawą. W Chrome odczytano 15 pierwszych stron wyszukiwania Topps, Panini i charytatywnych koszulek dla pięciu zawodników. Odczytano dwie aktualne aukcje Ronaldinho i ich zdjęcia oraz trzy archiwalne aukcje CR7. Dwa wcześniejsze adresy koszulek Ronaldinho nie zwróciły szczegółów.",
       "checkedAt": null,
       "lastSuccessAt": null,
       "agent": {
-        "checkedAt": "2027-01-01T09:53:47+00:00",
+        "checkedAt": "2027-01-02T09:06:24+00:00",
         "offers": 2,
         "scope": "partial",
-        "message": "Barcelona 2425 zł + 40 zł, PSG 2025 zł + 40 zł. Zakończoną ofertę Barcelona 19254332079 zastąpiła 19267224680 z tym samym zdjęciem za 2499 zł + 20 zł. AC Milan 2499 zł + 20 zł oraz Barcelona 1999 zł + 40 zł nadal powyżej pułapu. Karta Topps CR7 7199,95 zł + 34,99 zł. Nie potwierdzono żadnej nowej oferty do 1500 zł z dostawą. W Chrome odczytano 15 pierwszych stron wyszukiwania Topps, Panini i charytatywnych koszulek dla pięciu zawodników po ponowieniu. Odczytano dwie aktualne aukcje Ronaldinho i ich zdjęcia oraz trzy archiwalne aukcje CR7."
+        "message": "Barcelona 2425 zł + 40 zł, PSG 2025 zł + 40 zł, bez zmian. Nowa aukcja Cristiano Real Madryt 19268273090 powyżej pułapu, 3799 zł + 40 zł do 4 stycznia 22:39 CET, bez licytujących. Wznowienie Ronaldinho 19267224680 nadal 2499 zł + 20 zł. Brak nowej oferty do 1500 zł z dostawą. W Chrome odczytano 15 pierwszych stron wyszukiwania Topps, Panini i charytatywnych koszulek dla pięciu zawodników. Odczytano dwie aktualne aukcje Ronaldinho i ich zdjęcia oraz trzy archiwalne aukcje CR7. Dwa wcześniejsze adresy koszulek Ronaldinho nie zwróciły szczegółów."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:47+00:00",
+        "at": "2027-01-02T09:06:24+00:00",
         "status": "agent_checked",
         "scope": "partial",
-        "message": "Barcelona 2425 zł + 40 zł, PSG 2025 zł + 40 zł. Zakończoną ofertę Barcelona 19254332079 zastąpiła 19267224680 z tym samym zdjęciem za 2499 zł + 20 zł. AC Milan 2499 zł + 20 zł oraz Barcelona 1999 zł + 40 zł nadal powyżej pułapu. Karta Topps CR7 7199,95 zł + 34,99 zł. Nie potwierdzono żadnej nowej oferty do 1500 zł z dostawą. W Chrome odczytano 15 pierwszych stron wyszukiwania Topps, Panini i charytatywnych koszulek dla pięciu zawodników po ponowieniu. Odczytano dwie aktualne aukcje Ronaldinho i ich zdjęcia oraz trzy archiwalne aukcje CR7."
+        "message": "Barcelona 2425 zł + 40 zł, PSG 2025 zł + 40 zł, bez zmian. Nowa aukcja Cristiano Real Madryt 19268273090 powyżej pułapu, 3799 zł + 40 zł do 4 stycznia 22:39 CET, bez licytujących. Wznowienie Ronaldinho 19267224680 nadal 2499 zł + 20 zł. Brak nowej oferty do 1500 zł z dostawą. W Chrome odczytano 15 pierwszych stron wyszukiwania Topps, Panini i charytatywnych koszulek dla pięciu zawodników. Odczytano dwie aktualne aukcje Ronaldinho i ich zdjęcia oraz trzy archiwalne aukcje CR7. Dwa wcześniejsze adresy koszulek Ronaldinho nie zwróciły szczegółów."
       }
     },
     {
       "name": "Catawiki",
       "url": "https://www.catawiki.com",
       "status": "agent_checked",
-      "message": "Bieżąca kategoria Cristiano oraz szczegóły najtańszej podpisanej koszulki. Uzupełniające wyszukiwanie ulubionych nie dało kolejnej pozycji z potwierdzoną stawką i zdjęciem.",
+      "message": "Bieżąca kategoria Cristiano, szczegóły i zdjęcia dwóch podpisanych koszulek. Zapisany Manchester wzrósł do 602 EUR. Drugi Manchester w ramie przy stawce 60 EUR i wycenionej dostawie do Polski. Uzupełniające wyszukiwanie ulubionych nie dało kolejnej pozycji z potwierdzoną stawką i zdjęciem.",
       "checkedAt": null,
       "lastSuccessAt": null,
       "agent": {
-        "checkedAt": "2027-01-01T09:53:47.242Z",
-        "offers": 1,
+        "checkedAt": "2027-01-02T09:06:27.933Z",
+        "offers": 2,
         "scope": "partial",
-        "message": "Bieżąca kategoria Cristiano oraz szczegóły najtańszej podpisanej koszulki. Uzupełniające wyszukiwanie ulubionych nie dało kolejnej pozycji z potwierdzoną stawką i zdjęciem."
+        "message": "Bieżąca kategoria Cristiano, szczegóły i zdjęcia dwóch podpisanych koszulek. Zapisany Manchester wzrósł do 602 EUR. Drugi Manchester w ramie przy stawce 60 EUR i wycenionej dostawie do Polski. Uzupełniające wyszukiwanie ulubionych nie dało kolejnej pozycji z potwierdzoną stawką i zdjęciem."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:47.242Z",
+        "at": "2027-01-02T09:06:27.933Z",
         "status": "agent_checked",
         "scope": "partial",
-        "message": "Bieżąca kategoria Cristiano oraz szczegóły najtańszej podpisanej koszulki. Uzupełniające wyszukiwanie ulubionych nie dało kolejnej pozycji z potwierdzoną stawką i zdjęciem."
+        "message": "Bieżąca kategoria Cristiano, szczegóły i zdjęcia dwóch podpisanych koszulek. Zapisany Manchester wzrósł do 602 EUR. Drugi Manchester w ramie przy stawce 60 EUR i wycenionej dostawie do Polski. Uzupełniające wyszukiwanie ulubionych nie dało kolejnej pozycji z potwierdzoną stawką i zdjęciem."
       }
     },
     {
@@ -28917,13 +29215,13 @@
       "checkedAt": null,
       "lastSuccessAt": null,
       "agent": {
-        "checkedAt": "2027-01-01T09:53:51.558082+00:00",
+        "checkedAt": "2027-01-02T09:06:10.807771+00:00",
         "offers": 1,
         "scope": "partial",
         "message": "COMC Select SS-ZZ dostępna. Potwierdzono koszt transportu do Polski."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:51.558082+00:00",
+        "at": "2027-01-02T09:06:10.807771+00:00",
         "status": "agent_checked",
         "scope": "partial",
         "message": "COMC Select SS-ZZ dostępna. Potwierdzono koszt transportu do Polski."
@@ -28953,20 +29251,20 @@
       "name": "Icons.com",
       "url": "https://www.icons.com",
       "status": "agent_checked",
-      "message": "Zapisany wariant Classic Frame Zidane’a nadal Out of Stock na bieżącej karcie. Uzupełniający indeks pokazał koszulkę AC Milan Nazário, bez ceny i obejrzanego zdjęcia.",
+      "message": "Zapisany wariant Classic Frame Zidane’a nadal Out of Stock na bieżącej karcie. Uzupełniający indeks pokazał koszulkę AC Milan Nazário, bez aktualnej ceny i obejrzanego zdjęcia.",
       "checkedAt": null,
       "lastSuccessAt": null,
       "agent": {
-        "checkedAt": "2027-01-01T09:53:47.242Z",
+        "checkedAt": "2027-01-02T09:06:27.933Z",
         "offers": 0,
         "scope": "partial",
-        "message": "Zapisany wariant Classic Frame Zidane’a nadal Out of Stock na bieżącej karcie. Uzupełniający indeks pokazał koszulkę AC Milan Nazário, bez ceny i obejrzanego zdjęcia."
+        "message": "Zapisany wariant Classic Frame Zidane’a nadal Out of Stock na bieżącej karcie. Uzupełniający indeks pokazał koszulkę AC Milan Nazário, bez aktualnej ceny i obejrzanego zdjęcia."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:47.242Z",
+        "at": "2027-01-02T09:06:27.933Z",
         "status": "agent_checked",
         "scope": "partial",
-        "message": "Zapisany wariant Classic Frame Zidane’a nadal Out of Stock na bieżącej karcie. Uzupełniający indeks pokazał koszulkę AC Milan Nazário, bez ceny i obejrzanego zdjęcia."
+        "message": "Zapisany wariant Classic Frame Zidane’a nadal Out of Stock na bieżącej karcie. Uzupełniający indeks pokazał koszulkę AC Milan Nazário, bez aktualnej ceny i obejrzanego zdjęcia."
       }
     },
     {
@@ -29055,18 +29353,18 @@
       "checkedAt": null,
       "lastSuccessAt": null,
       "status": "agent_checked",
-      "message": "Brak kandydata z domeny Allegro Lokalnie do dalszej weryfikacji zdjęć w odczytanych zestawach. W Chrome odczytano 15 pierwszych stron osobnych zapytań Topps, Panini i koszulka dla pięciu zawodników.",
+      "message": "Brak kandydata z domeny Allegro Lokalnie do dalszej weryfikacji zdjęć w odczytanych zestawach. W Chrome podjęto 15 prób pierwszych stron osobnych zapytań Topps, Panini i koszulka dla pięciu zawodników. Odczytano 14 list, wyszukiwanie Ronaldinho Panini nie wyświetliło nagłówka.",
       "agent": {
-        "checkedAt": "2027-01-01T09:53:47+00:00",
+        "checkedAt": "2027-01-02T09:06:24+00:00",
         "offers": 0,
         "scope": "partial",
-        "message": "Brak kandydata z domeny Allegro Lokalnie do dalszej weryfikacji zdjęć w odczytanych zestawach. W Chrome odczytano 15 pierwszych stron osobnych zapytań Topps, Panini i koszulka dla pięciu zawodników."
+        "message": "Brak kandydata z domeny Allegro Lokalnie do dalszej weryfikacji zdjęć w odczytanych zestawach. W Chrome podjęto 15 prób pierwszych stron osobnych zapytań Topps, Panini i koszulka dla pięciu zawodników. Odczytano 14 list, wyszukiwanie Ronaldinho Panini nie wyświetliło nagłówka."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:47+00:00",
+        "at": "2027-01-02T09:06:24+00:00",
         "status": "agent_checked",
         "scope": "partial",
-        "message": "Brak kandydata z domeny Allegro Lokalnie do dalszej weryfikacji zdjęć w odczytanych zestawach. W Chrome odczytano 15 pierwszych stron osobnych zapytań Topps, Panini i koszulka dla pięciu zawodników."
+        "message": "Brak kandydata z domeny Allegro Lokalnie do dalszej weryfikacji zdjęć w odczytanych zestawach. W Chrome podjęto 15 prób pierwszych stron osobnych zapytań Topps, Panini i koszulka dla pięciu zawodników. Odczytano 14 list, wyszukiwanie Ronaldinho Panini nie wyświetliło nagłówka."
       }
     },
     {
@@ -29075,18 +29373,18 @@
       "checkedAt": null,
       "lastSuccessAt": null,
       "status": "agent_checked",
-      "message": "Zapisany wariant Juventus Zidane’a bez ramy nadal w sprzedaży za 689,99 GBP. Zdjęcie katalogowe obejrzane, dostawa PL bez wyceny. Bez nowej potwierdzonej oferty do 1500 PLN w uzupełniającym wyszukiwaniu.",
+      "message": "Zapisany wariant Juventus Zidane’a bez ramy nadal w sprzedaży za 689,99 GBP według karty produktu. Bez ponownego oglądania zdjęcia i bez wyceny dostawy do Polski. Bez nowej potwierdzonej oferty do 1500 PLN w uzupełniającym wyszukiwaniu.",
       "agent": {
-        "checkedAt": "2027-01-01T09:53:47.242Z",
-        "offers": 1,
+        "checkedAt": "2027-01-02T09:06:27.933Z",
+        "offers": 0,
         "scope": "partial",
-        "message": "Zapisany wariant Juventus Zidane’a bez ramy nadal w sprzedaży za 689,99 GBP. Zdjęcie katalogowe obejrzane, dostawa PL bez wyceny. Bez nowej potwierdzonej oferty do 1500 PLN w uzupełniającym wyszukiwaniu."
+        "message": "Zapisany wariant Juventus Zidane’a bez ramy nadal w sprzedaży za 689,99 GBP według karty produktu. Bez ponownego oglądania zdjęcia i bez wyceny dostawy do Polski. Bez nowej potwierdzonej oferty do 1500 PLN w uzupełniającym wyszukiwaniu."
       },
       "lastAgentAttempt": {
-        "at": "2027-01-01T09:53:47.242Z",
+        "at": "2027-01-02T09:06:27.933Z",
         "status": "agent_checked",
         "scope": "partial",
-        "message": "Zapisany wariant Juventus Zidane’a bez ramy nadal w sprzedaży za 689,99 GBP. Zdjęcie katalogowe obejrzane, dostawa PL bez wyceny. Bez nowej potwierdzonej oferty do 1500 PLN w uzupełniającym wyszukiwaniu."
+        "message": "Zapisany wariant Juventus Zidane’a bez ramy nadal w sprzedaży za 689,99 GBP według karty produktu. Bez ponownego oglądania zdjęcia i bez wyceny dostawy do Polski. Bez nowej potwierdzonej oferty do 1500 PLN w uzupełniającym wyszukiwaniu."
       }
     }
   ],
@@ -29102,6 +29400,15 @@
     "playersSearched": 29,
     "candidates": 6018,
     "source": "eBay",
-    "status": "awaiting_comparison_review"
+    "status": "partial_review",
+    "lastAgentReviewAt": "2027-01-02T09:06:30.350625+00:00",
+    "acceptedDeviations": 0,
+    "reviewedPlayerGroups": [
+      "ibrahimovic",
+      "kaka",
+      "salah",
+      "pele"
+    ],
+    "message": "6018 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
   }
 }
