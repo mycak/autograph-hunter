@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T09:54:07.085932+00:00",
+  "updatedAt": "2027-01-02T06:20:29Z",
   "rates": {
     "date": "2026-12-31",
     "values": {
@@ -28813,9 +28813,9 @@
       "name": "eBay",
       "url": "https://www.ebay.pl",
       "status": "ok",
-      "message": "Browse API: 5931 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
-      "checkedAt": "2027-01-01T06:24:48Z",
-      "lastSuccessAt": "2027-01-01T06:24:48Z",
+      "message": "Browse API: 6018 kandydatów dla 29 piłkarzy. Karty DE i US, koszulki DE. Limit na zapytanie dla ulubionych 1000, dla pozostałych 200. Publikacja po kontroli zdjęć, okazje wyłącznie po porównaniu cen.",
+      "checkedAt": "2027-01-02T06:20:29Z",
+      "lastSuccessAt": "2027-01-02T06:20:29Z",
       "agent": {
         "checkedAt": "2027-01-01T09:52:23.113373+00:00",
         "offers": 36,
@@ -29098,19 +29098,10 @@
     "marcelo"
   ],
   "opportunityDiscovery": {
-    "checkedAt": "2027-01-01T06:24:48Z",
+    "checkedAt": "2027-01-02T06:20:29Z",
     "playersSearched": 29,
-    "candidates": 5931,
+    "candidates": 6018,
     "source": "eBay",
-    "status": "partial_review",
-    "lastAgentReviewAt": "2027-01-01T09:54:07.085932+00:00",
-    "acceptedDeviations": 0,
-    "reviewedPlayerGroups": [
-      "ibrahimovic",
-      "yamal",
-      "xavi",
-      "maradona"
-    ],
-    "message": "5931 tropów Browse API dla 29 piłkarzy. Przegląd częściowy; w sprawdzonych pozycjach nie potwierdzono trzech zgodnych porównań."
+    "status": "awaiting_comparison_review"
   }
 }
